@@ -3,6 +3,8 @@
 > Part of **[202X — Open Problems That Could Accelerate AI Progress](../README.md)**.  
 > **Entries:** 45 | **Priority Score Formula:** `0.20*Cap + 0.15*Comp + 0.15*Energy + 0.15*Sci + 0.15*Auto + 0.10*Tract + 0.10*Verif` (all dimensions on a 1–5 scale, max 5.00).
 
+> **Scoring note:** Priority Score uses the seven listed component ratings on a 1–5 scale. Any AI Impact Dimensions section uses the same ratings; any Safety rating is supplemental and unweighted, while cross-domain comments are qualitative.
+
 [← Back to Main Catalogue Overview](../README.md)
 
 ---
@@ -12,12 +14,12 @@
 **Discipline:** Computer Science  
 **Subfield:** Computational Complexity  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** FOUNDATIONAL  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Fundamental unknown  
-**Priority Score:** 3.00 / 5.00 *(Cap: 5, Comp: 3, Energy: 2, Sci: 4, Auto: 3, Tract: 1, Verif: 1)*
+**Priority Score:** 3.00 / 5.00 *(Cap: 5, Comp: 3, Energy: 2, Sci: 4, Auto: 3, Tract: 1, Verif: 1)*  
 
 **1. Fundamental question**
 Does $\mathsf{P} = \mathsf{NP}$—that is, can every decision problem whose solution can be verified in deterministic polynomial time also be solved in deterministic polynomial time?
@@ -61,18 +63,18 @@ High confidence in problem status and barriers; low tractability in the 2027–2
 **Discipline:** Computer Science  
 **Subfield:** Computational Complexity & Algebraic Algorithms  
 **Problem Category:** Mathematical open problem  
-**Status:** PARTIALLY SOLVED
+**Status:** PARTIALLY SOLVED  
 **Research Maturity:** FOUNDATIONAL  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Long-term (2033–2040)  
-**Priority Score:** 3.30 / 5.00 *(Cap: 3, Comp: 5, Energy: 4, Sci: 3, Auto: 2, Tract: 3, Verif: 3)*
+**Priority Score:** 3.30 / 5.00 *(Cap: 3, Comp: 5, Energy: 4, Sci: 3, Auto: 2, Tract: 3, Verif: 3)*  
 
 **1. Fundamental question**
 What is the exact value of the matrix multiplication exponent $\omega$—specifically, can two $n \times n$ matrices be multiplied in $O(n^{2+\epsilon})$ arithmetic operations for every $\epsilon > 0$ ($\omega = 2$)?
 
 **2. Current state of knowledge**
-Strassen (1969) showed $\omega < 2.81$. Using refined asymmetric variants of the laser method on Coppersmith–Winograd tensors, Alman, Duan, Williams, Xu, and Zhou (SODA 2025; [[arXiv:2404.16349](https://arxiv.org/abs/2404.16349)](https://arxiv.org/abs/2404.16349)) proved $\omega < 2.371339$. In August 2026, Dupont et al. (including Alman and Vassilevska Williams) improved this via ML-assisted and AlphaEvolve-refined optimization to $\omega < 2.371177$, followed in October 2026 by a structured-optimization refinement reporting $\omega < 2.37115924$. Most dramatically, in October–November 2026, OpenAI released unreviewed preprints (and partial Lean 4 formalizations) claiming $\omega \le 9/4 = 2.25$ over $\mathbb{C}$ (Oct 2, 2026) and a matching $\lceil n^{9/4}/2 \rceil$ lower bound for formal arithmetic circuits over every field (Nov 24, 2026). Because the $9/4$ claims challenge the long-standing $\omega = 2$ conjecture and have not yet completed comprehensive independent peer review, both the laser-method upper bounds (bounded above $2.3078$ by Ambainis, Filmus, and Le Gall, STOC 2015) and the $9/4$ preprints remain under active verification.
+Strassen (1969) showed $\omega < 2.81$. Using refined asymmetric variants of the laser method on Coppersmith–Winograd tensors, Alman, Duan, Williams, Xu, and Zhou (SODA 2025; [arXiv:2404.16349](https://arxiv.org/abs/2404.16349)) proved $\omega < 2.371339$. In August 2026, Dupont et al. (including Alman and Vassilevska Williams) improved this via ML-assisted and AlphaEvolve-refined optimization to $\omega < 2.371177$, followed in October 2026 by a structured-optimization refinement reporting $\omega < 2.37115924$. In October 2026, an OpenAI preprint claimed the upper bound $\omega_{\mathbb{C}} \le 9/4$; a November companion claimed a matching lower bound for formal arithmetic circuits over every field and presents the resulting exact exponent as its conclusion ([OpenAI release and Lean scope](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md)). Keep the claims distinct: the upper-bound result, the lower-bound statement, and the computational model are separate claims. These preprints and formalizations are not the same status as peer-reviewed results, and their broad implications remain subject to independent expert review. The preprint upper bound also has an independent constructive exposition ([Pass, 2026](https://arxiv.org/abs/2610.28627)).
 
 **3. Why is it unsolved?**
 Existing tensor-rank and laser-method analyses hit structural barriers (such as the Ambainis–Filmus–Le Gall barrier) far above $\omega = 2$, and practical matrix multiplication algorithms with small hidden constants remain elusive even for modest $n$ (though AI search like AlphaTensor and AlphaEvolve found improved $4 \times 4$ complex schemes).
@@ -81,7 +83,7 @@ Existing tensor-rank and laser-method analyses hit structural barriers (such as 
 Dense and batched matrix multiplication (GEMM) accounts for the overwhelming majority of FLOPs in Transformer training and inference. Even if asymptotic galactic algorithms do not immediately beat cuBLAS at $n \sim 4096$, discovering practically fast sub-cubic schemes or proving $\omega = 2$ via new algebraic structures could transform large-scale linear algebra.
 
 **5. Potential breakthrough**
-Discovering a practical, cache-friendly algorithm with $\omega < 2.5$ and small constant overhead, or breaking the Coppersmith–Winograd laser-method barrier via new tensor families or AI-guided algebraic search.
+If the October–November 2026 OpenAI claims survive expert review, the asymptotic question changes shape: the best known upper bound would be $\omega \le 9/4$ rather than $2.371\ldots$, and the long-conjectured $\omega = 2$ would be ruled out within the formal arithmetic-circuit model (the lower-bound claim is model-specific, and the Lean formalization currently covers only a narrower, division-free claim). The remaining breakthrough would then be practical: a cache-friendly algorithm with small constant overhead that realizes a sub-cubic exponent near $2.25$ at GPU tensor sizes, plus independent verification of the preprints. Absent that verification, the prior target stands: breaking the Coppersmith–Winograd laser-method barrier via new tensor families or AI-guided algebraic search.
 
 **6. Potential AI impact**
 - **Intelligence:** Enables larger models and context windows per fixed compute budget.
@@ -97,10 +99,10 @@ Discovering a practical, cache-friendly algorithm with $\omega < 2.5$ and small 
 Group-theoretic approaches (Cohn–Umans), automated tensor-rank discovery (AlphaEvolve/RL), and Lean 4 formalization of asymptotic tensor certificates.
 
 **8. Key references**
-- J. Alman, R. Duan, V. Vassilevska Williams, Y. Xu, Z. Xu, and R. Zhou, "More Asymmetry Yields Faster Matrix Multiplication," *SODA 2025* ([[arXiv:2404.16349](https://arxiv.org/abs/2404.16349)](https://arxiv.org/abs/2404.16349)), 2025.
-- A. Novikov et al., "AlphaEvolve: A coding agent for scientific and algorithmic discovery," *arXiv preprint* ([[arXiv:2506.13131](https://arxiv.org/abs/2506.13131)](https://arxiv.org/abs/2506.13131)), 2025.
-- E. Dupont et al., "Improving the matrix multiplication exponent with modern optimization and AlphaEvolve," *arXiv preprint* ([[arXiv:2608.16884](https://arxiv.org/abs/2608.16884)](https://arxiv.org/abs/2608.16884)), August 2026 (refining to $\omega < 2.371177$).
-- OpenAI Math Team, "The matrix multiplication exponent is nine fourths," *Unreviewed Preprint & Lean Formalization* (`openai/math` repository), October–November 2026 (claiming $\omega = 9/4$ over arbitrary fields for formal arithmetic circuits; awaiting independent peer review).
+- J. Alman, R. Duan, V. Vassilevska Williams, Y. Xu, Z. Xu, and R. Zhou, "More Asymmetry Yields Faster Matrix Multiplication," *SODA 2025* ([arXiv:2404.16349](https://arxiv.org/abs/2404.16349)), 2025.
+- A. Novikov et al., "AlphaEvolve: A coding agent for scientific and algorithmic discovery," *arXiv preprint* ([arXiv:2506.13131](https://arxiv.org/abs/2506.13131)), 2025.
+- E. Dupont et al., "Improving the matrix multiplication exponent with modern optimization and AlphaEvolve," *arXiv preprint* ([arXiv:2608.16884](https://arxiv.org/abs/2608.16884)), August 2026 (refining to $\omega < 2.371177$).
+- OpenAI, "The matrix multiplication exponent is nine fourths," *preprint and Lean formalization*, November 24, 2026 ([release and formalization scope](https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/README.md)); authors claim an exact exponent and a lower bound in the stated formal arithmetic-circuit model. Treat the theorem and its model-level implications as claims pending broad independent expert review.
 
 **9. Confidence and limitations**
 High confidence in current bounds ($\omega < 2.371339$ peer-reviewed SODA 2025; $< 2.371177$ 2026 preprint). Practical impact on GPU-scale $n$ remains constrained by constant factors and memory bandwidth.
@@ -112,12 +114,12 @@ High confidence in current bounds ($\omega < 2.371339$ peer-reviewed SODA 2025; 
 **Discipline:** Computer Science  
 **Subfield:** Computational Complexity & Fine-Grained Complexity  
 **Problem Category:** Algorithmic limitation  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 4.20 / 5.00 *(Cap: 5, Comp: 5, Energy: 4, Sci: 3, Auto: 4, Tract: 4, Verif: 4)*
+**Priority Score:** 4.20 / 5.00 *(Cap: 5, Comp: 5, Energy: 4, Sci: 3, Auto: 4, Tract: 4, Verif: 4)*  
 
 **1. Fundamental question**
 Under the Strong Exponential Time Hypothesis (SETH), under what exact structural, spectral, or bounded-entry conditions can Transformer softmax attention be approximated in truly subquadratic time $O(n^{2-\epsilon})$ without sacrificing worst-case or average-case expressiveness?
@@ -161,12 +163,12 @@ High confidence in the SETH conditional barrier; practical relevance depends on 
 **Discipline:** Computer Science  
 **Subfield:** Computational Complexity (Circuit Complexity)  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** FOUNDATIONAL  
 **AI Relevance:** MODERATE  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Fundamental unknown  
-**Priority Score:** 2.75 / 5.00 *(Cap: 3, Comp: 3, Energy: 2, Sci: 4, Auto: 2, Tract: 2, Verif: 3)*
+**Priority Score:** 2.75 / 5.00 *(Cap: 3, Comp: 3, Energy: 2, Sci: 4, Auto: 2, Tract: 2, Verif: 3)*  
 
 **1. Fundamental question**
 Can we prove superpolynomial circuit lower bounds for explicit functions in $\mathsf{NP}$ or $\mathsf{EXP}$ against threshold circuits ($\mathsf{TC}^0$), $\mathsf{NC}^1$, or general Boolean circuits?
@@ -210,12 +212,12 @@ High confidence in mathematical status; breakthroughs in $\mathsf{TC}^0$ lower b
 **Discipline:** Computer Science  
 **Subfield:** Computational Complexity & Cryptography  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Long-term (2033–2040)  
-**Priority Score:** 3.20 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 4, Auto: 3, Tract: 2, Verif: 4)*
+**Priority Score:** 3.20 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 4, Auto: 3, Tract: 2, Verif: 4)*  
 
 **1. Fundamental question**
 Can we unconditionally rule out intermediate worlds in Impagliazzo's taxonomy—specifically *Heuristica* (worst-case hard $\mathsf{NP}$, easy on average) and *Pessiland* (average-case hard $\mathsf{NP}$, no one-way functions)—via the complexity of meta-complexity problems such as MCSP and time-bounded Kolmogorov complexity ($\mathsf{MINKT}$)?
@@ -259,12 +261,12 @@ High confidence in recent meta-complexity advances; full resolution of Impagliaz
 **Discipline:** Computer Science  
 **Subfield:** Communication Complexity  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** FOUNDATIONAL  
 **AI Relevance:** INDIRECT  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Long-term (2033–2040)  
-**Priority Score:** 2.40 / 5.00 *(Cap: 2, Comp: 3, Energy: 3, Sci: 3, Auto: 1, Tract: 3, Verif: 2)*
+**Priority Score:** 2.40 / 5.00 *(Cap: 2, Comp: 3, Energy: 3, Sci: 3, Auto: 1, Tract: 3, Verif: 2)*  
 
 **1. Fundamental question**
 For every Boolean function $f: \{0,1\}^n \times \{0,1\}^n \to \{0,1\}$, is the deterministic two-party communication complexity $D(f)$ bounded by $(\log \operatorname{rank}(M_f))^{O(1)}$?
@@ -308,12 +310,12 @@ High confidence in mathematical status; indirect relevance to practical AI syste
 **Discipline:** Computer Science  
 **Subfield:** Computational Complexity & Approximation Algorithms  
 **Problem Category:** Mathematical open problem  
-**Status:** PARTIALLY SOLVED
+**Status:** PARTIALLY SOLVED  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** MODERATE  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Long-term (2033–2040)  
-**Priority Score:** 2.70 / 5.00 *(Cap: 3, Comp: 3, Energy: 2, Sci: 3, Auto: 2, Tract: 2, Verif: 4)*
+**Priority Score:** 2.70 / 5.00 *(Cap: 3, Comp: 3, Energy: 2, Sci: 3, Auto: 2, Tract: 2, Verif: 4)*  
 
 **1. Fundamental question**
 Is it $\mathsf{NP}$-hard to distinguish whether a Unique Game instance has an assignment satisfying at least $1-\epsilon$ of its constraints versus at most $\delta$ of its constraints, for every $\epsilon, \delta > 0$?
@@ -357,12 +359,12 @@ High confidence; 2-to-2 games are proved, full UGC remains open.
 **Discipline:** Computer Science  
 **Subfield:** Algorithms, Formal Languages & Neural Architectures  
 **Problem Category:** Algorithmic limitation  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 4.50 / 5.00 *(Cap: 5, Comp: 5, Energy: 4, Sci: 4, Auto: 5, Tract: 4, Verif: 4)*
+**Priority Score:** 4.50 / 5.00 *(Cap: 5, Comp: 5, Energy: 4, Sci: 4, Auto: 5, Tract: 4, Verif: 4)*  
 
 **1. Fundamental question**
 Can a subquadratic-time, hardware-parallelizable sequence architecture break the $\mathsf{TC}^0$ expressiveness ceiling to perform exact arbitrary-length state tracking (e.g., $S_5$ permutation composition, exact code execution) without reverting to $O(n)$ sequential recurrence bottlenecks?
@@ -406,12 +408,12 @@ High confidence; active frontier with immediate architectural impact in 2027–2
 **Discipline:** Computer Science  
 **Subfield:** Algorithms & Data Structures  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** MODERATE  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.00 / 5.00 *(Cap: 3, Comp: 4, Energy: 2, Sci: 3, Auto: 3, Tract: 3, Verif: 3)*
+**Priority Score:** 3.00 / 5.00 *(Cap: 3, Comp: 4, Energy: 2, Sci: 3, Auto: 3, Tract: 3, Verif: 3)*  
 
 **1. Fundamental question**
 Can we achieve subpolynomial worst-case update and query times for fundamental dynamic graph problems (such as exact dynamic All-Pairs Shortest Paths, reachability, or minimum cut) without violating fine-grained complexity hypotheses (APSP, SETH, 3SUM)?
@@ -455,12 +457,12 @@ High confidence in theoretical barriers; practical AI impact is concentrated in 
 **Discipline:** Computer Science  
 **Subfield:** Algorithms & Data Structures (Beyond Worst-Case Analysis)  
 **Problem Category:** Research opportunity  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.80 / 5.00 *(Cap: 4, Comp: 4, Energy: 3, Sci: 3, Auto: 4, Tract: 5, Verif: 4)*
+**Priority Score:** 3.80 / 5.00 *(Cap: 4, Comp: 4, Energy: 3, Sci: 3, Auto: 4, Tract: 5, Verif: 4)*  
 
 **1. Fundamental question**
 What are the tightest Pareto-optimal trade-offs between *consistency* (performance when ML predictions are accurate) and *robustness* (worst-case performance when predictions are adversarial) for core online, scheduling, caching, and data-structure problems?
@@ -504,12 +506,12 @@ High confidence; highly tractable with immediate systems impact.
 **Discipline:** Computer Science  
 **Subfield:** Algorithms & Data Structures (Streaming & Sketching)  
 **Problem Category:** Algorithmic limitation  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.60 / 5.00 *(Cap: 3, Comp: 4, Energy: 4, Sci: 3, Auto: 3, Tract: 4, Verif: 5)*
+**Priority Score:** 3.60 / 5.00 *(Cap: 3, Comp: 4, Energy: 4, Sci: 3, Auto: 3, Tract: 4, Verif: 5)*  
 
 **1. Fundamental question**
 What are the exact space-accuracy lower bounds for single-pass streaming sketches of softmax attention, inner-product heavy hitters, and dynamic high-dimensional embedding matrices?
@@ -553,12 +555,12 @@ High confidence; bridging worst-case sketching lower bounds with adaptive LLM di
 **Discipline:** Computer Science  
 **Subfield:** Algorithms & Data Structures  
 **Problem Category:** Algorithmic limitation  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.60 / 5.00 *(Cap: 4, Comp: 4, Energy: 3, Sci: 3, Auto: 4, Tract: 4, Verif: 3)*
+**Priority Score:** 3.60 / 5.00 *(Cap: 4, Comp: 4, Energy: 3, Sci: 3, Auto: 4, Tract: 4, Verif: 3)*  
 
 **1. Fundamental question**
 Can we design dynamic Approximate Nearest Neighbor (ANN) data structures with provable sublinear query time and bounded recall for Maximum Inner Product Search (MIPS), hyperbolic/non-metric spaces, and rapidly mutating vector corpora?
@@ -602,12 +604,12 @@ High confidence; strong practical relevance to RAG and agentic memory.
 **Discipline:** Computer Science  
 **Subfield:** Algorithms & Data Structures  
 **Problem Category:** Algorithmic limitation  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.30 / 5.00 *(Cap: 3, Comp: 4, Energy: 4, Sci: 4, Auto: 2, Tract: 3, Verif: 3)*
+**Priority Score:** 3.30 / 5.00 *(Cap: 3, Comp: 4, Energy: 4, Sci: 4, Auto: 2, Tract: 3, Verif: 3)*  
 
 **1. Fundamental question**
 What are the optimal output-sensitive algorithms and fine-grained lower bounds for contracting arbitrary sparse tensors (and sparse-times-dense neural operators) across irregular sparsity patterns?
@@ -651,12 +653,12 @@ High confidence; bridging theoretical output-sensitive bounds with GPU memory co
 **Discipline:** Computer Science  
 **Subfield:** Algorithms & Online Learning Theory  
 **Problem Category:** Mathematical open problem  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.60 / 5.00 *(Cap: 4, Comp: 3, Energy: 3, Sci: 3, Auto: 5, Tract: 4, Verif: 3)*
+**Priority Score:** 3.60 / 5.00 *(Cap: 4, Comp: 3, Energy: 3, Sci: 3, Auto: 5, Tract: 4, Verif: 3)*  
 
 **1. Fundamental question**
 What are the minimax-optimal dynamic regret bounds for online learning and contextual bandits when feedback is simultaneously delayed, partial (bandit), non-stationary, and strategically influenced by the learner's own actions?
@@ -700,12 +702,12 @@ High confidence; tractable progress expected in 2027–2028.
 **Discipline:** Computer Science  
 **Subfield:** Algorithms & External-Memory Data Structures  
 **Problem Category:** Algorithmic limitation  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.60 / 5.00 *(Cap: 3, Comp: 4, Energy: 4, Sci: 3, Auto: 3, Tract: 5, Verif: 4)*
+**Priority Score:** 3.60 / 5.00 *(Cap: 3, Comp: 4, Energy: 4, Sci: 3, Auto: 3, Tract: 5, Verif: 4)*  
 
 **1. Fundamental question**
 What are the I/O-optimal scheduling, activation-rematerialization (checkpointing), and tensor-offloading algorithms across multi-tier memory hierarchies (SRAM, HBM, DRAM, NVMe) for arbitrary computation graphs?
@@ -749,12 +751,12 @@ High confidence; highly tractable with immediate engineering and algorithmic pay
 **Discipline:** Computer Science  
 **Subfield:** Distributed & Parallel Computing  
 **Problem Category:** Research opportunity  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.75 / 5.00 *(Cap: 4, Comp: 5, Energy: 4, Sci: 3, Auto: 3, Tract: 4, Verif: 3)*
+**Priority Score:** 3.75 / 5.00 *(Cap: 4, Comp: 5, Energy: 4, Sci: 3, Auto: 3, Tract: 4, Verif: 3)*  
 
 **1. Fundamental question**
 Can infrequent-synchronization distributed optimization algorithms match synchronous all-reduce scaling laws at 100B+ parameter scale across low-bandwidth, high-latency WAN interconnects without degrading convergence or downstream reasoning?
@@ -798,12 +800,12 @@ High confidence; scaling behavior above 100B parameters with MoE routing remains
 **Discipline:** Computer Science  
 **Subfield:** Distributed & Parallel Computing  
 **Problem Category:** Algorithmic limitation  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.10 / 5.00 *(Cap: 3, Comp: 4, Energy: 3, Sci: 2, Auto: 3, Tract: 4, Verif: 3)*
+**Priority Score:** 3.10 / 5.00 *(Cap: 3, Comp: 4, Energy: 3, Sci: 2, Auto: 3, Tract: 4, Verif: 3)*  
 
 **1. Fundamental question**
 How can asynchronous distributed optimization achieve optimal wall-clock convergence rates in heterogeneous clusters with arbitrary stragglers, node churn, and unbounded gradient staleness?
@@ -847,12 +849,12 @@ High confidence; immediate payoff in RL reasoning post-training and elastic spot
 **Discipline:** Computer Science  
 **Subfield:** Distributed & Parallel Computing  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** MODERATE  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.05 / 5.00 *(Cap: 3, Comp: 3, Energy: 2, Sci: 2, Auto: 4, Tract: 3, Verif: 5)*
+**Priority Score:** 3.05 / 5.00 *(Cap: 3, Comp: 3, Energy: 2, Sci: 2, Auto: 4, Tract: 3, Verif: 5)*  
 
 **1. Fundamental question**
 What are the information-theoretic limits of Byzantine-resilient distributed optimization when honest workers hold statistically heterogeneous (non-IID) data?
@@ -896,12 +898,12 @@ High confidence; purely algorithmic solutions face hard statistical-impossibilit
 **Discipline:** Computer Science  
 **Subfield:** Distributed Computing & Fault-Tolerant Consensus  
 **Problem Category:** Engineering bottleneck  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** MODERATE  
 **Evidence Quality:** MEDIUM  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 2.90 / 5.00 *(Cap: 2, Comp: 3, Energy: 3, Sci: 2, Auto: 4, Tract: 3, Verif: 4)*
+**Priority Score:** 2.90 / 5.00 *(Cap: 2, Comp: 3, Energy: 3, Sci: 2, Auto: 4, Tract: 3, Verif: 4)*  
 
 **1. Fundamental question**
 Can Byzantine Fault Tolerant (BFT) consensus and verifiable-compute protocols verify non-deterministic floating-point AI inference and training at high throughput without $O(n)$ redundant re-execution?
@@ -945,12 +947,12 @@ Medium-high confidence; ZK-ML overhead numbers are rapidly evolving, so exact sl
 **Discipline:** Computer Science  
 **Subfield:** Distributed & Parallel Computing  
 **Problem Category:** Engineering bottleneck  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.45 / 5.00 *(Cap: 3, Comp: 5, Energy: 4, Sci: 2, Auto: 2, Tract: 5, Verif: 4)*
+**Priority Score:** 3.45 / 5.00 *(Cap: 3, Comp: 5, Energy: 4, Sci: 2, Auto: 2, Tract: 5, Verif: 4)*  
 
 **1. Fundamental question**
 How can we systematically co-schedule fine-grained communication collectives (All-Reduce, All-Gather, All-to-All) with GEMM/attention compute kernels to eliminate exposed communication bubbles in 3D/MoE parallelism?
@@ -994,12 +996,12 @@ High confidence; immediate, high-tractability systems impact.
 **Discipline:** Computer Science  
 **Subfield:** Computer Architecture & Memory Hierarchy  
 **Problem Category:** Engineering bottleneck  
-**Status:** ENGINEERING BOTTLENECK
+**Status:** ENGINEERING BOTTLENECK  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 4.40 / 5.00 *(Cap: 5, Comp: 5, Energy: 5, Sci: 4, Auto: 4, Tract: 3, Verif: 4)*
+**Priority Score:** 4.40 / 5.00 *(Cap: 5, Comp: 5, Energy: 5, Sci: 4, Auto: 4, Tract: 3, Verif: 4)*  
 
 **1. Fundamental question**
 How can computer architecture and algorithm-hardware co-design overcome the widening divergence between accelerator peak FLOPs ($3\times$ every 2 years) and DRAM/interconnect bandwidth ($1.4\times$–$1.6\times$ every 2 years)?
@@ -1043,12 +1045,12 @@ High confidence; well-documented physical and architectural bottleneck.
 **Discipline:** Computer Science  
 **Subfield:** Computer Architecture & Compilers  
 **Problem Category:** Engineering bottleneck  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.60 / 5.00 *(Cap: 3, Comp: 5, Energy: 5, Sci: 3, Auto: 3, Tract: 3, Verif: 3)*
+**Priority Score:** 3.60 / 5.00 *(Cap: 3, Comp: 5, Energy: 5, Sci: 3, Auto: 3, Tract: 3, Verif: 3)*  
 
 **1. Fundamental question**
 What unified programming abstractions, memory-consistency models, and compiler stacks can transparently map tensor and graph workloads onto heterogeneous Processing-in-Memory (PIM) and Near-Memory Processing (NMP) substrates?
@@ -1092,12 +1094,12 @@ High confidence; software/compiler maturity lags hardware prototypes.
 **Discipline:** Computer Science  
 **Subfield:** Computer Architecture & Compilers  
 **Problem Category:** Algorithmic limitation  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.75 / 5.00 *(Cap: 4, Comp: 5, Energy: 4, Sci: 3, Auto: 3, Tract: 4, Verif: 3)*
+**Priority Score:** 3.75 / 5.00 *(Cap: 4, Comp: 5, Energy: 4, Sci: 3, Auto: 3, Tract: 4, Verif: 3)*  
 
 **1. Fundamental question**
 How can spatial dataflow compilers (for systolic arrays, CGRAs, TPUs, and wafer-scale engines) efficiently map dynamic-shape, data-dependent control flow and irregular sparsity without incurring runtime reconfiguration stalls?
@@ -1141,12 +1143,12 @@ High confidence; critical bridge between ASIC hardware and dynamic AI algorithms
 **Discipline:** Computer Science  
 **Subfield:** Computer Architecture  
 **Problem Category:** Engineering bottleneck  
-**Status:** ENGINEERING BOTTLENECK
+**Status:** ENGINEERING BOTTLENECK  
 **Research Maturity:** EMERGING  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.30 / 5.00 *(Cap: 3, Comp: 5, Energy: 4, Sci: 3, Auto: 2, Tract: 3, Verif: 3)*
+**Priority Score:** 3.30 / 5.00 *(Cap: 3, Comp: 5, Energy: 4, Sci: 3, Auto: 2, Tract: 3, Verif: 3)*  
 
 **1. Fundamental question**
 What on-package, wafer-scale, and 3D-stacked interconnect topologies, fault-tolerant routing algorithms, and thermal-aware placement strategies maximize bisection bandwidth per watt for trillion-parameter AI clusters?
@@ -1190,12 +1192,12 @@ High confidence; tightly coupled with physical packaging and thermal engineering
 **Discipline:** Computer Science  
 **Subfield:** Computer Architecture & Numerical Computing  
 **Problem Category:** Engineering bottleneck  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.30 / 5.00 *(Cap: 3, Comp: 3, Energy: 2, Sci: 4, Auto: 3, Tract: 4, Verif: 5)*
+**Priority Score:** 3.30 / 5.00 *(Cap: 3, Comp: 3, Energy: 2, Sci: 4, Auto: 3, Tract: 4, Verif: 5)*  
 
 **1. Fundamental question**
 Can we achieve bit-exact deterministic floating-point reductions (FP16/BF16/FP8/FP4) across parallel GPU/TPU threads and varying batch sizes with negligible (<2%) throughput overhead?
@@ -1239,12 +1241,12 @@ High confidence; highly tractable in software/hardware co-design.
 **Discipline:** Computer Science  
 **Subfield:** Programming Languages, Formal Verification & AI  
 **Problem Category:** Scientific open problem  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 4.00 / 5.00 *(Cap: 5, Comp: 3, Energy: 2, Sci: 5, Auto: 4, Tract: 4, Verif: 5)*
+**Priority Score:** 4.00 / 5.00 *(Cap: 5, Comp: 3, Energy: 2, Sci: 5, Auto: 4, Tract: 4, Verif: 5)*  
 
 **1. Fundamental question**
 Can neural-symbolic theorem provers scale beyond competition-math (IMO/Putnam) to autonomously formalize, conjecture, and prove open research-level theorems in proof assistants like Lean 4, Isabelle, and Coq?
@@ -1288,12 +1290,12 @@ High confidence; rapid progress observed in 2024–2026, though research-level a
 **Discipline:** Computer Science  
 **Subfield:** Formal Verification & AI Safety  
 **Problem Category:** Algorithmic limitation  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.20 / 5.00 *(Cap: 3, Comp: 2, Energy: 2, Sci: 3, Auto: 5, Tract: 3, Verif: 5)*
+**Priority Score:** 3.20 / 5.00 *(Cap: 3, Comp: 2, Energy: 2, Sci: 3, Auto: 5, Tract: 3, Verif: 5)*  
 
 **1. Fundamental question**
 Can formal verification methods (bound propagation, SMT, SDP, Branch-and-Bound) scale from million-parameter perception/control networks to billion-parameter Transformers and closed-loop learned cyber-physical controllers?
@@ -1337,12 +1339,12 @@ High confidence; exact worst-case verification at LLM scale is likely impossible
 **Discipline:** Computer Science  
 **Subfield:** Programming Languages, Compilers & Synthesis  
 **Problem Category:** Research opportunity  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.90 / 5.00 *(Cap: 3, Comp: 5, Energy: 5, Sci: 3, Auto: 3, Tract: 4, Verif: 5)*
+**Priority Score:** 3.90 / 5.00 *(Cap: 3, Comp: 5, Energy: 5, Sci: 3, Auto: 3, Tract: 4, Verif: 5)*  
 
 **1. Fundamental question**
 Can automated superoptimizers jointly search across algebraic graph rewrites, thread-block tiling, and low-level hardware ISA instructions with formal/probabilistic equivalence guarantees to outperform hand-written vendor libraries (cuBLAS/cuDNN/FlashAttention)?
@@ -1386,12 +1388,12 @@ High confidence; very high near-term tractability and impact.
 **Discipline:** Computer Science  
 **Subfield:** Programming Languages & Program Synthesis  
 **Problem Category:** Research opportunity  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.50 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 3, Auto: 4, Tract: 4, Verif: 5)*
+**Priority Score:** 3.50 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 3, Auto: 4, Tract: 4, Verif: 5)*  
 
 **1. Fundamental question**
 Can LLM-based program synthesis coupled with ownership/refinement type systems and SMT verifiers (e.g., Rust, Verus, Dafny, F*) automatically synthesize and verify production-scale systems code (OS kernels, compilers, distributed protocols) with minimal human proof annotations?
@@ -1435,12 +1437,12 @@ High confidence; strong momentum in verified AI-generated systems code.
 **Discipline:** Computer Science  
 **Subfield:** Programming Languages & Probabilistic AI  
 **Problem Category:** Research opportunity  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.45 / 5.00 *(Cap: 4, Comp: 3, Energy: 3, Sci: 4, Auto: 3, Tract: 3, Verif: 4)*
+**Priority Score:** 3.45 / 5.00 *(Cap: 4, Comp: 3, Energy: 3, Sci: 4, Auto: 3, Tract: 3, Verif: 4)*  
 
 **1. Fundamental question**
 Can universal probabilistic programming languages (PPLs) achieve amortized, GPU-accelerated posterior inference over structured, trans-dimensional program spaces (combining discrete symbolic structure with continuous parameters) at deep-learning scale?
@@ -1484,12 +1486,12 @@ High confidence; bridging neural amortization with formal PPLs is an active, pro
 **Discipline:** Computer Science  
 **Subfield:** AI Training & Inference Efficiency  
 **Problem Category:** Scientific open problem  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 4.60 / 5.00 *(Cap: 5, Comp: 5, Energy: 4, Sci: 4, Auto: 5, Tract: 5, Verif: 4)*
+**Priority Score:** 4.60 / 5.00 *(Cap: 5, Comp: 5, Energy: 4, Sci: 4, Auto: 5, Tract: 5, Verif: 4)*  
 
 **1. Fundamental question**
 What are the universal scaling laws governing the trade-off between pre-training parameters, RL post-training compute, and test-time search/reasoning compute, and how should an inference system allocate test-time compute per query?
@@ -1533,12 +1535,12 @@ High confidence; central active frontier in 2027–2028 AI systems.
 **Discipline:** Computer Science  
 **Subfield:** AI Architectures & Inference Efficiency  
 **Problem Category:** Algorithmic limitation  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 4.05 / 5.00 *(Cap: 4, Comp: 5, Energy: 5, Sci: 3, Auto: 4, Tract: 4, Verif: 3)*
+**Priority Score:** 4.05 / 5.00 *(Cap: 4, Comp: 5, Energy: 5, Sci: 3, Auto: 4, Tract: 4, Verif: 3)*  
 
 **1. Fundamental question**
 Can neural architectures learn to perform variable-depth *continuous latent reasoning* (recurrent depth / Adaptive Computation Time) and halt optimally without relying on verbose, discrete natural-language Chain-of-Thought tokens?
@@ -1582,12 +1584,12 @@ High confidence; latent reasoning is emerging rapidly, though interpretability o
 **Discipline:** Computer Science  
 **Subfield:** AI Systems & Inference Efficiency  
 **Problem Category:** Engineering bottleneck  
-**Status:** ENGINEERING BOTTLENECK
+**Status:** ENGINEERING BOTTLENECK  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 4.25 / 5.00 *(Cap: 4, Comp: 5, Energy: 5, Sci: 3, Auto: 4, Tract: 5, Verif: 4)*
+**Priority Score:** 4.25 / 5.00 *(Cap: 4, Comp: 5, Energy: 5, Sci: 3, Auto: 4, Tract: 5, Verif: 4)*  
 
 **1. Fundamental question**
 How can autoregressive Transformer serving sustain 1M–10M+ token contexts at high batch sizes without hitting HBM capacity exhaustion and memory-bandwidth saturation from the KV cache?
@@ -1631,12 +1633,12 @@ High confidence; immediate engineering and algorithmic tractability.
 **Discipline:** Computer Science  
 **Subfield:** AI Training & Model Compression  
 **Problem Category:** Scientific open problem  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.80 / 5.00 *(Cap: 3, Comp: 5, Energy: 5, Sci: 3, Auto: 3, Tract: 4, Verif: 4)*
+**Priority Score:** 3.80 / 5.00 *(Cap: 3, Comp: 5, Energy: 5, Sci: 3, Auto: 3, Tract: 4, Verif: 4)*  
 
 **1. Fundamental question**
 What is the fundamental information-theoretic bit-per-parameter floor (e.g., 1.58 bits, 1 bit, or sub-1-bit) for frontier foundation models to retain full-precision reasoning, in-context learning, and knowledge capacity?
@@ -1680,12 +1682,12 @@ High confidence; frontier-scale (>100B) native 1.58-bit training results remain 
 **Discipline:** Computer Science  
 **Subfield:** Optimization & AI Training Efficiency  
 **Problem Category:** Research opportunity  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.80 / 5.00 *(Cap: 4, Comp: 5, Energy: 4, Sci: 3, Auto: 2, Tract: 5, Verif: 4)*
+**Priority Score:** 3.80 / 5.00 *(Cap: 4, Comp: 5, Energy: 4, Sci: 3, Auto: 2, Tract: 5, Verif: 4)*  
 
 **1. Fundamental question**
 Can scalable matrix-preconditioned and second-order optimizers (such as SOAP and Muon) provably and consistently beat AdamW in wall-clock time and final loss at 100B+ parameter, multi-trillion-token scale?
@@ -1729,12 +1731,12 @@ High confidence; highly tractable with rapid adoption in 2026–2028 training st
 **Discipline:** Computer Science  
 **Subfield:** Machine Learning Theory & Data Systems  
 **Problem Category:** Scientific open problem  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.75 / 5.00 *(Cap: 5, Comp: 3, Energy: 2, Sci: 4, Auto: 4, Tract: 4, Verif: 4)*
+**Priority Score:** 3.75 / 5.00 *(Cap: 5, Comp: 3, Energy: 2, Sci: 4, Auto: 4, Tract: 4, Verif: 4)*  
 
 **1. Fundamental question**
 Under what exact mixing ratios, verifier-filtering rules, and cryptographic/statistical provenance mechanisms can generative models train on synthetic data without suffering progressive *model collapse* (loss of distribution tails and variance)?
@@ -1778,12 +1780,12 @@ High confidence; well-established phenomenon with clear mitigation paths in veri
 **Discipline:** Computer Science  
 **Subfield:** Automated Algorithm Design & AI Systems  
 **Problem Category:** Research opportunity  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 4.50 / 5.00 *(Cap: 5, Comp: 5, Energy: 4, Sci: 5, Auto: 4, Tract: 4, Verif: 4)*
+**Priority Score:** 4.50 / 5.00 *(Cap: 5, Comp: 5, Energy: 4, Sci: 5, Auto: 4, Tract: 4, Verif: 4)*  
 
 **1. Fundamental question**
 Can LLM-driven evolutionary coding agents reliably discover *asymptotically novel* algorithms, mathematical bounds, and hardware-optimal GPU/TPU kernels—creating a measurable positive feedback loop on AI's own compute efficiency?
@@ -1827,12 +1829,12 @@ High confidence; verified empirical impact on real production systems.
 **Discipline:** Computer Science  
 **Subfield:** Machine Learning & Continual Learning  
 **Problem Category:** Scientific open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.95 / 5.00 *(Cap: 5, Comp: 3, Energy: 3, Sci: 4, Auto: 5, Tract: 4, Verif: 3)*
+**Priority Score:** 3.95 / 5.00 *(Cap: 5, Comp: 3, Energy: 3, Sci: 4, Auto: 5, Tract: 4, Verif: 3)*  
 
 **1. Fundamental question**
 How can deep neural networks learn continuously from non-stationary data streams indefinitely—retaining prior capabilities (*stability*) while preserving full adaptability to new tasks (*plasticity*)—without storing or replaying all past data?
@@ -1876,12 +1878,12 @@ High confidence; fundamental bottleneck for lifelong learning agents.
 **Discipline:** Computer Science  
 **Subfield:** Causal Inference & World Models  
 **Problem Category:** Scientific open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** EMERGING  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.80 / 5.00 *(Cap: 5, Comp: 2, Energy: 2, Sci: 5, Auto: 5, Tract: 3, Verif: 4)*
+**Priority Score:** 3.80 / 5.00 *(Cap: 5, Comp: 2, Energy: 2, Sci: 5, Auto: 5, Tract: 3, Verif: 4)*  
 
 **1. Fundamental question**
 Under what minimal interventional, temporal, or multi-environment assumptions can an AI system learn *provably identifiable* high-level causal variables and structural equations directly from unstructured perceptual observations (video, text, sensors)?
@@ -1925,12 +1927,12 @@ High confidence; theoretical identifiability gaps are well-characterized.
 **Discipline:** Computer Science  
 **Subfield:** Reinforcement Learning & Sequential Decision Making  
 **Problem Category:** Scientific open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.70 / 5.00 *(Cap: 5, Comp: 3, Energy: 2, Sci: 4, Auto: 5, Tract: 3, Verif: 3)*
+**Priority Score:** 3.70 / 5.00 *(Cap: 5, Comp: 3, Energy: 2, Sci: 4, Auto: 5, Tract: 3, Verif: 3)*  
 
 **1. Fundamental question**
 How can autonomous agents autonomously discover reusable temporal abstractions (skills/options/subgoals) and assign credit across $10^4$–$10^6$-step horizons with sparse, delayed rewards?
@@ -1974,12 +1976,12 @@ High confidence; core open problem in RL and agentic AI.
 **Discipline:** Computer Science  
 **Subfield:** Algorithmic Game Theory & Multi-Agent Systems  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.45 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 3, Auto: 5, Tract: 3, Verif: 4)*
+**Priority Score:** 3.45 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 3, Auto: 5, Tract: 3, Verif: 4)*  
 
 **1. Fundamental question**
 How can large-scale populations of autonomous, self-interested or partially cooperative AI agents compute stable, welfare-enhancing equilibria (correlated/coarse correlated or incentive-compatible mechanisms) in polynomial time despite the $\mathsf{PPAD}$-completeness of Nash equilibria?
@@ -2023,12 +2025,12 @@ High confidence; $\mathsf{PPAD}$ hardness is established, while practical LLM mu
 **Discipline:** Computer Science  
 **Subfield:** AI Interpretability & Neural Circuits  
 **Problem Category:** Scientific open problem  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.40 / 5.00 *(Cap: 4, Comp: 2, Energy: 2, Sci: 4, Auto: 4, Tract: 3, Verif: 5)*
+**Priority Score:** 3.40 / 5.00 *(Cap: 4, Comp: 2, Energy: 2, Sci: 4, Auto: 4, Tract: 3, Verif: 5)*  
 
 **1. Fundamental question**
 Can we develop scalable, mathematically grounded methods to fully decompose polysemantic frontier neural networks into faithful, human-auditable computational circuits—resolving superposition without losing critical "dark matter" reconstruction error?
@@ -2072,12 +2074,12 @@ High confidence; active frontier with open debates on whether SAEs capture true 
 **Discipline:** Computer Science  
 **Subfield:** AI Safety & Alignment Theory  
 **Problem Category:** Scientific open problem  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** MEDIUM  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.55 / 5.00 *(Cap: 4, Comp: 2, Energy: 2, Sci: 4, Auto: 5, Tract: 3, Verif: 5)*
+**Priority Score:** 3.55 / 5.00 *(Cap: 4, Comp: 2, Energy: 2, Sci: 4, Auto: 5, Tract: 3, Verif: 5)*  
 
 **1. Fundamental question**
 How can human supervisors (or weaker trusted models) reliably evaluate, train, and verify the correctness and safety of AI outputs on tasks that are too complex, subtle, or vast for humans to judge directly?
@@ -2121,12 +2123,12 @@ Medium-high confidence; empirical validation at superhuman capability gaps remai
 **Discipline:** Computer Science  
 **Subfield:** Neuromorphic Computing & Bio-Inspired Algorithms  
 **Problem Category:** Research opportunity  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** MODERATE  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Long-term (2033–2040)  
-**Priority Score:** 3.50 / 5.00 *(Cap: 3, Comp: 4, Energy: 5, Sci: 3, Auto: 4, Tract: 3, Verif: 2)*
+**Priority Score:** 3.50 / 5.00 *(Cap: 3, Comp: 4, Energy: 5, Sci: 3, Auto: 4, Tract: 3, Verif: 2)*  
 
 **1. Fundamental question**
 Can purely local, event-driven, spike-based learning algorithms match the accuracy and scaling laws of global Backpropagation Through Time (BPTT) while preserving $100\times$–$1000\times$ energy efficiency on asynchronous neuromorphic hardware?
@@ -2170,12 +2172,12 @@ High confidence; remains a longer-term alternative to mainstream dense/sparse GP
 **Discipline:** Computer Science  
 **Subfield:** Machine Learning Theory & Generalization  
 **Problem Category:** Scientific open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** FOUNDATIONAL  
 **AI Relevance:** CRITICAL  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.85 / 5.00 *(Cap: 5, Comp: 3, Energy: 3, Sci: 4, Auto: 5, Tract: 3, Verif: 3)*
+**Priority Score:** 3.85 / 5.00 *(Cap: 5, Comp: 3, Energy: 3, Sci: 4, Auto: 5, Tract: 3, Verif: 3)*  
 
 **1. Fundamental question**
 What inductive biases, training objectives, and architectural structures guarantee *systematic compositional generalization* (extrapolating learned primitives to novel combinations, larger problem sizes, and shifted distributions) with human-like sample efficiency?

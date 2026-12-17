@@ -3,6 +3,8 @@
 > Part of **[202X — Open Problems That Could Accelerate AI Progress](../README.md)**.  
 > **Entries:** 45 | **Priority Score Formula:** `0.20*Cap + 0.15*Comp + 0.15*Energy + 0.15*Sci + 0.15*Auto + 0.10*Tract + 0.10*Verif` (all dimensions on a 1–5 scale, max 5.00).
 
+> **Scoring note:** Priority Score uses the seven listed component ratings on a 1–5 scale. Any AI Impact Dimensions section uses the same ratings; any Safety rating is supplemental and unweighted, while cross-domain comments are qualitative.
+
 [← Back to Main Catalogue Overview](../README.md)
 
 ---
@@ -11,13 +13,14 @@
 
 - **Discipline:** Mathematics
 - **Subfield:** Statistical Learning Theory & Overparameterized Models
-- **Problem Category:** Generalization Theory
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed linear theory + extensive empirical/kernel follow-ups)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–7 years
 - **Priority Score:** 3.53 / 5.00 *(Cap: 4, Comp: 3.5, Energy: 3, Sci: 4, Auto: 3, Tract: 3, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Generalization Theory | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed linear theory + extensive empirical/kernel follow-ups)
 
 #### 1. Problem Statement
 Establish necessary and sufficient mathematical conditions under which deep, nonlinear neural networks trained with gradient-based optimizers interpolate noisy training data (achieving zero training error) while simultaneously achieving vanishing excess test risk (benign overfitting) in genuine feature-learning (rich) regimes, rather than lazy/kernel regimes.
@@ -63,13 +66,14 @@ Links statistical learning theory, high-dimensional probability, random matrix t
 
 - **Discipline:** Mathematics
 - **Subfield:** Statistical Learning Theory & Foundation Models
-- **Problem Category:** Scaling Theory
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed solvable models + empirical Chinchilla/Kaplan laws)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 2–5 years
 - **Priority Score:** 3.88 / 5.00 *(Cap: 4, Comp: 4.5, Energy: 4, Sci: 3.5, Auto: 3.5, Tract: 3, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Scaling Theory | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed solvable models + empirical Chinchilla/Kaplan laws)
 
 #### 1. Problem Statement
 Derive empirical neural scaling laws ($L(N, D) \approx E + A N^{-\alpha} + B D^{-\beta}$) from first principles for deep, feature-learning architectures (such as Transformers trained on discrete/hierarchical data) rather than static random-feature or kernel approximations, and predict the exact exponents $\alpha, \beta$ and compute-optimal frontier from data structure.
@@ -115,13 +119,14 @@ Bridges statistical learning theory, random matrix theory, statistical mechanics
 
 - **Discipline:** Mathematics
 - **Subfield:** Theoretical Computer Science & Foundation Model Theory
-- **Problem Category:** Expressivity & Complexity Bounds
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed TACL/ICLR theorems)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–6 years
 - **Priority Score:** 3.73 / 5.00 *(Cap: 4.5, Comp: 3.5, Energy: 3, Sci: 3.5, Auto: 4.5, Tract: 2.5, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Expressivity & Complexity Bounds | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed TACL/ICLR theorems)
 
 #### 1. Problem Statement
 Determine the exact circuit complexity class of fixed-depth, log-precision Transformer architectures (matching upper and lower bounds within $\mathsf{TC}^0$), and characterize the minimal chain-of-thought (CoT) or recurrence depth required to cross into $\mathsf{NC}^1$, $\mathsf{L}$, or $\mathsf{P}$ under realistic training and precision constraints.
@@ -167,13 +172,14 @@ Connects circuit complexity, automata theory, formal verification, and foundatio
 
 - **Discipline:** Mathematics
 - **Subfield:** Learning Theory & Transformer Dynamics
-- **Problem Category:** Algorithmic Learning Theory
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Emerging / Active
-- **AI Relevance:** Direct
-- **Evidence Quality:** Moderate-High (ICML/NeurIPS theory on linear models; nonlinear case open)
+- **Research Maturity:** EMERGING
+- **AI Relevance:** HIGH
+- **Evidence Quality:** MEDIUM
 - **Timeline Outlook:** 3–6 years
 - **Priority Score:** 3.70 / 5.00 *(Cap: 4.5, Comp: 3.5, Energy: 3, Sci: 3.5, Auto: 4, Tract: 3, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Algorithmic Learning Theory | Research Maturity: Emerging / Active | AI Relevance: Direct | Evidence Quality: Moderate-High (ICML/NeurIPS theory on linear models; nonlinear case open)
 
 #### 1. Problem Statement
 Prove when and why pre-training a multi-layer nonlinear Transformer with gradient descent converges to weights that implement iterative optimization (mesa-optimization) or Bayes-optimal inference in-context for general nonlinear, compositional, and non-Gaussian task distributions.
@@ -219,13 +225,14 @@ Connects meta-learning, Bayesian statistics, non-convex optimization, and mechan
 
 - **Discipline:** Mathematics
 - **Subfield:** Optimization Dynamics & Statistical Physics of Learning
-- **Problem Category:** Dynamical Systems & Generalization
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (ICLR/NeurIPS papers + mechanistic reverse-engineering)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 2–5 years
 - **Priority Score:** 3.58 / 5.00 *(Cap: 3.5, Comp: 4, Energy: 3.5, Sci: 3.5, Auto: 3.5, Tract: 3, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Dynamical Systems & Generalization | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (ICLR/NeurIPS papers + mechanistic reverse-engineering)
 
 #### 1. Problem Statement
 Formulate a rigorous, predictive dynamical-systems theory for *grokking*—predicting the exact critical time $t_{\text{grok}}$ and parameter/regularization phase boundaries at which a neural network transitions abruptly from memorization to generalization—for general multi-layer architectures beyond modular arithmetic.
@@ -271,13 +278,14 @@ Connects dynamical systems, statistical physics, singular learning theory, and m
 
 - **Discipline:** Mathematics
 - **Subfield:** Statistical Learning Theory & Generative Modeling
-- **Problem Category:** Sample & Computational Complexity
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed ALT/ICLR/ICML papers)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 2–5 years
 - **Priority Score:** 3.78 / 5.00 *(Cap: 4, Comp: 4, Energy: 3.5, Sci: 4, Auto: 3, Tract: 4, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Sample & Computational Complexity | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed ALT/ICLR/ICML papers)
 
 #### 1. Problem Statement
 Establish tight, dimension-free (or intrinsic-dimension-dependent) end-to-end sample and iteration complexity bounds for score-based diffusion models on general manifold-supported, non-smooth, and multimodal data distributions, jointly accounting for score estimation, neural approximation, and SDE/ODE discretization.
@@ -323,13 +331,14 @@ Connects stochastic differential equations, nonparametric statistics, differenti
 
 - **Discipline:** Mathematics
 - **Subfield:** Learning Theory & Complexity
-- **Problem Category:** Computational Learning Limits
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Established Foundation
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed ICML/COLT/STOC results)
+- **Research Maturity:** ESTABLISHED
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 4–8 years
 - **Priority Score:** 3.60 / 5.00 *(Cap: 4, Comp: 3.5, Energy: 3, Sci: 3.5, Auto: 4, Tract: 3, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Computational Learning Limits | Research Maturity: Established Foundation | AI Relevance: Direct | Evidence Quality: High (peer-reviewed ICML/COLT/STOC results)
 
 #### 1. Problem Statement
 Characterize precisely which function classes are both *expressible* by polynomial-size neural networks and *efficiently learnable* by gradient-based methods (SGD/Adam) vs. those separated by Statistical Query (SQ) or cryptographic hardness barriers, and identify natural structural priors on data distributions that collapse this gap.
@@ -374,13 +383,14 @@ Bridges computational complexity, cryptography, statistical query learning, and 
 
 - **Discipline:** Mathematics
 - **Subfield:** Optimization Theory & Dynamical Systems
-- **Problem Category:** Non-Convex Optimization
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed ICLR papers)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 2–5 years
 - **Priority Score:** 3.73 / 5.00 *(Cap: 3.5, Comp: 4.5, Energy: 4, Sci: 3.5, Auto: 2.5, Tract: 4, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Non-Convex Optimization | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed ICLR papers)
 
 #### 1. Problem Statement
 Prove global convergence and implicit regularization guarantees for gradient descent (and Adam/momentum) operating in the *Edge of Stability* (EoS) regime ($\lambda_{\max}(\nabla^2 L) \approx 2/\eta$), where classical descent-lemma assumptions ($\eta < 2/L$) are violated.
@@ -426,13 +436,14 @@ Connects numerical optimization, bifurcation/averaging theory in dynamical syste
 
 - **Discipline:** Mathematics
 - **Subfield:** Optimization & Game Theory
-- **Problem Category:** Computational Complexity & Optimization
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed STOC/ICML results)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–7 years
 - **Priority Score:** 3.60 / 5.00 *(Cap: 4, Comp: 3.5, Energy: 3, Sci: 3.5, Auto: 4, Tract: 3, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Computational Complexity & Optimization | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed STOC/ICML results)
 
 #### 1. Problem Statement
 Identify broad, practically relevant structural subclasses of nonconvex-nonconcave min-max optimization problems (and alternative local equilibrium concepts) that admit polynomial-time first-order convergence guarantees, bypassing the $\mathrm{PPAD}$-completeness and exponential query lower bounds of the general problem.
@@ -477,13 +488,14 @@ Bridges mathematical optimization, algorithmic game theory, complexity theory ($
 
 - **Discipline:** Mathematics
 - **Subfield:** Reinforcement Learning & Stochastic Control
-- **Problem Category:** Optimization & Sample Complexity
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed JMLR/COLT foundations)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–6 years
 - **Priority Score:** 3.93 / 5.00 *(Cap: 4.5, Comp: 4, Energy: 3.5, Sci: 3.5, Auto: 4.5, Tract: 3, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Optimization & Sample Complexity | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed JMLR/COLT foundations)
 
 #### 1. Problem Statement
 Establish global convergence rates and polynomial sample complexity bounds for policy gradient (PG), natural policy gradient (NPG), and actor-critic methods when policies and value functions are parameterized by nonlinear deep neural networks, particularly in partially observable (POMDP) and long-horizon settings.
@@ -529,13 +541,14 @@ Connects reinforcement learning theory, stochastic optimal control, non-convex o
 
 - **Discipline:** Mathematics
 - **Subfield:** Mathematical Optimization
-- **Problem Category:** Oracle Complexity & Algorithms
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed ICML/NeurIPS/arXiv papers)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 2–5 years
 - **Priority Score:** 3.60 / 5.00 *(Cap: 3.5, Comp: 4, Energy: 3.5, Sci: 3, Auto: 3.5, Tract: 4, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Oracle Complexity & Algorithms | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed ICML/NeurIPS/arXiv papers)
 
 #### 1. Problem Statement
 Determine tight matching upper and lower oracle complexity bounds (with respect to condition number $\kappa$, accuracy $\varepsilon$, and problem dimension) for deterministic and stochastic bilevel optimization in both nonconvex-strongly-convex and nonconvex-nonconvex regimes, particularly using purely first-order oracles (without Hessian-vector products).
@@ -581,13 +594,14 @@ Connects mathematical programming, variational analysis, meta-learning, and game
 
 - **Discipline:** Mathematics
 - **Subfield:** Optimization Theory
-- **Problem Category:** Oracle Complexity Lower Bounds
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Established Foundation
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed *Mathematical Programming* 2023)
+- **Research Maturity:** ESTABLISHED
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–6 years
 - **Priority Score:** 3.35 / 5.00 *(Cap: 3, Comp: 4, Energy: 3.5, Sci: 3, Auto: 2.5, Tract: 4, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Oracle Complexity Lower Bounds | Research Maturity: Established Foundation | AI Relevance: Direct | Evidence Quality: High (peer-reviewed *Mathematical Programming* 2023)
 
 #### 1. Problem Statement
 Establish tight minimax oracle complexity lower bounds and matching optimal algorithms for non-convex stochastic optimization under realistic deep-learning noise models (heavy-tailed gradient noise, coordinate-wise adaptive clipping, and non-uniform smoothness $(L_0, L_1)$) rather than uniform Lipschitz gradients and bounded variance.
@@ -632,13 +646,14 @@ Connects mathematical optimization, heavy-tailed probability, and deep learning 
 
 - **Discipline:** Mathematics
 - **Subfield:** Optimization & Learning Theory
-- **Problem Category:** Implicit Regularization
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed NeurIPS/ICLR/COLT works)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 2–5 years
 - **Priority Score:** 3.70 / 5.00 *(Cap: 4, Comp: 4.5, Energy: 4, Sci: 3, Auto: 2.5, Tract: 3.5, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Implicit Regularization | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed NeurIPS/ICLR/COLT works)
 
 #### 1. Problem Statement
 Characterize the exact implicit bias of adaptive gradient methods (Adam, AdamW, Lion, Muon) in non-linear deep networks—explaining mathematically what geometric norm or margin they maximize, why Adam outperforms SGD on Transformers, and when adaptive preconditioning helps or harms generalization.
@@ -683,13 +698,14 @@ Connects dynamical systems, convex/non-convex duality, and large-scale deep lear
 
 - **Discipline:** Mathematics
 - **Subfield:** Non-Convex Optimization
-- **Problem Category:** Landscape Geometry & Escape Dynamics
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed JACM/ICML results)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–6 years
 - **Priority Score:** 3.28 / 5.00 *(Cap: 3.5, Comp: 3.5, Energy: 3, Sci: 3.5, Auto: 2.5, Tract: 3, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Landscape Geometry & Escape Dynamics | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed JACM/ICML results)
 
 #### 1. Problem Statement
 Establish polynomial-time escape guarantees for perturbed gradient descent and SGD around *higher-order (degenerate) saddle points*—where both the gradient and all eigenvalues of the Hessian vanish ($\nabla f = 0, \lambda_{\min}(\nabla^2 f) = 0$)—as naturally arise from neuron permutation, scaling, and zero-weight symmetries in deep neural networks.
@@ -734,13 +750,14 @@ Connects differential topology (Morse-Bott theory), algebraic geometry, and deep
 
 - **Discipline:** Mathematics
 - **Subfield:** Distributed Optimization
-- **Problem Category:** Communication & Convergence Complexity
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed ICML/NeurIPS papers)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 2–5 years
 - **Priority Score:** 3.58 / 5.00 *(Cap: 3.5, Comp: 4, Energy: 3.5, Sci: 3, Auto: 3, Tract: 4, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Communication & Convergence Complexity | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed ICML/NeurIPS papers)
 
 #### 1. Problem Statement
 Establish tight communication-vs-computation lower bounds and optimal algorithms for decentralized, asynchronous, and federated non-convex optimization (such as Local SGD / DiLoCo) when client/worker data distributions are arbitrarily heterogeneous and communication graphs are sparse or time-varying.
@@ -785,13 +802,14 @@ Connects distributed optimization, spectral graph theory, and large-scale ML sys
 
 - **Discipline:** Mathematics
 - **Subfield:** High-Dimensional Probability
-- **Problem Category:** Concentration & Statistical Guarantees
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed probability & COLT/NeurIPS works)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–6 years
 - **Priority Score:** 3.33 / 5.00 *(Cap: 3.5, Comp: 3, Energy: 2.5, Sci: 3.5, Auto: 3.5, Tract: 3.5, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Concentration & Statistical Guarantees | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed probability & COLT/NeurIPS works)
 
 #### 1. Problem Statement
 Develop sharp, dimension-free non-asymptotic concentration inequalities and generalization bounds for stochastic optimization and empirical risk minimization when data streams are simultaneously temporally dependent (non-i.i.d. Markovian or mixing) and heavy-tailed, as encountered in reinforcement learning, continual learning, and autoregressive LLM training.
@@ -836,13 +854,14 @@ Connects probability theory, Markov chain mixing, robust statistics, and reinfor
 
 - **Discipline:** Mathematics
 - **Subfield:** Random Matrix Theory & Free Probability
-- **Problem Category:** Spectral Theory of Deep Networks
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed NeurIPS/ICLR papers + RMT foundations)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–7 years
 - **Priority Score:** 3.50 / 5.00 *(Cap: 3.5, Comp: 4, Energy: 3.5, Sci: 4, Auto: 2.5, Tract: 3, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Spectral Theory of Deep Networks | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed NeurIPS/ICLR papers + RMT foundations)
 
 #### 1. Problem Statement
 Extend free probability and random matrix theory from *at-initialization* infinite-width neural network Jacobians to *trained, finite-width* deep architectures (including attention and residual blocks), deriving exact limiting singular-value and eigenvalue distributions of coupled weight-matrix products after gradient descent.
@@ -888,13 +907,14 @@ Connects operator algebras, free probability, random matrix theory, and deep net
 
 - **Discipline:** Mathematics
 - **Subfield:** Random Matrix Theory & Statistical Mechanics
-- **Problem Category:** Empirical Spectral Density Theory
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed *JMLR* 2021)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–7 years
 - **Priority Score:** 3.28 / 5.00 *(Cap: 3.5, Comp: 3.5, Energy: 3, Sci: 3.5, Auto: 2.5, Tract: 3, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Empirical Spectral Density Theory | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed *JMLR* 2021)
 
 #### 1. Problem Statement
 Provide a first-principles mathematical derivation explaining how and when Stochastic Gradient Descent (SGD) transforms initially Marchenko–Pastur (Gaussian) weight-matrix spectra into heavy-tailed power-law Empirical Spectral Densities (ESDs), and rigorously prove how the resulting power-law exponent $\alpha$ governs generalization error.
@@ -938,13 +958,14 @@ Connects heavy-tailed random matrix theory, statistical physics, and model compr
 
 - **Discipline:** Mathematics
 - **Subfield:** Information Theory & Learning Theory
-- **Problem Category:** Information-Theoretic Limits
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Debate
-- **AI Relevance:** Direct
-- **Evidence Quality:** Moderate-High (peer-reviewed ICLR/Entropy/arXiv works)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** MEDIUM
 - **Timeline Outlook:** 4–8 years
 - **Priority Score:** 3.25 / 5.00 *(Cap: 3.5, Comp: 3.5, Energy: 3, Sci: 3.5, Auto: 3, Tract: 2.5, Verif: 3.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Information-Theoretic Limits | Research Maturity: Active Debate | AI Relevance: Direct | Evidence Quality: Moderate-High (peer-reviewed ICLR/Entropy/arXiv works)
 
 #### 1. Problem Statement
 Formulate a mathematically well-posed, estimator-independent generalization of the Information Bottleneck (IB) functional for deterministic continuous deep networks (where naive mutual information $I(X; T)$ is infinite or vacuous), and determine rigorously whether compression of irrelevant input information is necessary or sufficient for generalization.
@@ -989,13 +1010,14 @@ Connects Shannon information theory, rate-distortion theory, and self-supervised
 
 - **Discipline:** Mathematics
 - **Subfield:** Statistical Mechanics & Spin Glass Theory
-- **Problem Category:** Landscape Geometry & Phase Transitions
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed *PNAS*/PRL/JSTAT works)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 4–8 years
 - **Priority Score:** 3.38 / 5.00 *(Cap: 3.5, Comp: 3.5, Energy: 3, Sci: 4, Auto: 3, Tract: 3, Verif: 3.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Landscape Geometry & Phase Transitions | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed *PNAS*/PRL/JSTAT works)
 
 #### 1. Problem Statement
 Rigorously prove the replica-symmetry-breaking (RSB) and Franz-Parisi potential predictions for multi-layer neural networks—establishing mathematically when exponentially rare, wide, high-local-entropy solution clusters exist and why polynomial-time local algorithms (SGD, message passing) find them despite glassy barriers.
@@ -1040,13 +1062,14 @@ Connects spin-glass probability theory, statistical mechanics, and non-convex op
 
 - **Discipline:** Mathematics
 - **Subfield:** Information Theory
-- **Problem Category:** Rate-Distortion Limits
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed CVPR/IEEE TIT/NeurIPS works)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 2–5 years
 - **Priority Score:** 3.55 / 5.00 *(Cap: 3.5, Comp: 4, Energy: 4, Sci: 3, Auto: 3, Tract: 3.5, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Rate-Distortion Limits | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed CVPR/IEEE TIT/NeurIPS works)
 
 #### 1. Problem Statement
 Characterize the exact operational Rate-Distortion-Perception (RDP) function for *deterministic* encoders and decoders (without shared common randomness) and for semantic/task-oriented distortion metrics, closing the gap between asymptotic information-theoretic achievability bounds and practical neural compression systems.
@@ -1091,13 +1114,14 @@ Connects Shannon information theory, optimal transport, generative modeling, and
 
 - **Discipline:** Mathematics
 - **Subfield:** Numerical Analysis & Stochastic PDEs
-- **Problem Category:** Curse-of-Dimensionality & Error Bounds
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed *PNAS*/SIAM/FoCM works)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–7 years
 - **Priority Score:** 3.75 / 5.00 *(Cap: 4, Comp: 4, Energy: 3.5, Sci: 4.5, Auto: 3, Tract: 3, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Curse-of-Dimensionality & Error Bounds | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed *PNAS*/SIAM/FoCM works)
 
 #### 1. Problem Statement
 Prove complete *a priori* error bounds—scaling polynomially in dimension $d$ and accounting jointly for time discretization, neural network approximation, generalization from finite Monte Carlo trajectories, and non-convex optimization—for Deep BSDE and related deep-learning solvers of high-dimensional nonlinear parabolic PDEs (such as Hamilton-Jacobi-Bellman and coupled FBSDEs).
@@ -1142,13 +1166,14 @@ Connects stochastic analysis, numerical PDEs, statistical learning theory, and s
 
 - **Discipline:** Mathematics
 - **Subfield:** Numerical Analysis & Operator Learning
-- **Problem Category:** Approximation & Generalization in Function Spaces
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed *JMLR* 2021/2023)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–6 years
 - **Priority Score:** 3.95 / 5.00 *(Cap: 4, Comp: 4.5, Energy: 4, Sci: 4.5, Auto: 3, Tract: 3.5, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Approximation & Generalization in Function Spaces | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed *JMLR* 2021/2023)
 
 #### 1. Problem Statement
 Establish sharp quantitative sample-complexity and approximation-complexity bounds for Neural Operators (such as Fourier Neural Operators and DeepONets) when learning nonlinear, multi-scale, and chaotic PDE solution operators (e.g., 3D Navier-Stokes, Kuramoto-Sivashinsky, or climate dynamics), including long-time rollout stability on invariant attractors.
@@ -1193,13 +1218,14 @@ Connects functional analysis, ergodic theory, numerical PDEs, and AI for science
 
 - **Discipline:** Mathematics
 - **Subfield:** Scientific Machine Learning & Numerical PDEs
-- **Problem Category:** Optimization Conditioning
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed NeurIPS 2021 + extensive follow-ups)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 2–5 years
 - **Priority Score:** 3.68 / 5.00 *(Cap: 3.5, Comp: 4, Energy: 3.5, Sci: 4.5, Auto: 2.5, Tract: 3.5, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Optimization Conditioning | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed NeurIPS 2021 + extensive follow-ups)
 
 #### 1. Problem Statement
 Design mathematically provable preconditioning, loss-weighting, or weak-formulation schemes for Physics-Informed Neural Networks (PINNs) that guarantee polynomial-time convergence on stiff, convection-dominated, and multi-scale PDEs where standard soft-residual PINNs fail catastrophically.
@@ -1244,13 +1270,14 @@ Connects numerical linear algebra (preconditioning), variational PDEs, and scien
 
 - **Discipline:** Mathematics
 - **Subfield:** Numerical Analysis & Dynamical Systems
-- **Problem Category:** Numerical Stability & Geometric Integration
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Emerging / Active
-- **AI Relevance:** Direct
-- **Evidence Quality:** Moderate-High (peer-reviewed NeurIPS/ICLR/SIAM works)
+- **Research Maturity:** EMERGING
+- **AI Relevance:** HIGH
+- **Evidence Quality:** MEDIUM
 - **Timeline Outlook:** 3–6 years
 - **Priority Score:** 3.70 / 5.00 *(Cap: 3.5, Comp: 4, Energy: 3.5, Sci: 4.5, Auto: 3, Tract: 3.5, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Numerical Stability & Geometric Integration | Research Maturity: Emerging / Active | AI Relevance: Direct | Evidence Quality: Moderate-High (peer-reviewed NeurIPS/ICLR/SIAM works)
 
 #### 1. Problem Statement
 Establish rigorous A-stability, symplectic/energy-conservation, and long-time error propagation bounds for learned neural ODEs and differentiable hybrid numerical integrators when applied to stiff dynamical systems (where Jacobian eigenvalues span many orders of magnitude).
@@ -1295,13 +1322,14 @@ Connects geometric numerical integration, stiff ODE analysis, and continuous-tim
 
 - **Discipline:** Mathematics
 - **Subfield:** Fluid Dynamics & Scientific Machine Learning
-- **Problem Category:** Closure Modeling & PDE Regularity
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed *Annu. Rev. Fluid Mech.* 2019 + JFM/JCP works)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 4–8 years
 - **Priority Score:** 3.95 / 5.00 *(Cap: 4, Comp: 4, Energy: 4, Sci: 5, Auto: 3, Tract: 3, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Closure Modeling & PDE Regularity | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed *Annu. Rev. Fluid Mech.* 2019 + JFM/JCP works)
 
 #### 1. Problem Statement
 Formulate data-driven Reynolds-Averaged Navier-Stokes (RANS) and Large-Eddy Simulation (LES) turbulence closure models with provable *a posteriori* numerical stability, realizability (positive semi-definiteness of the Reynolds stress tensor), Galilean/rotational invariance, and error bounds across unseen Reynolds numbers and geometries.
@@ -1346,13 +1374,14 @@ Connects fluid mechanics, equivariant deep learning, numerical PDE stability, an
 
 - **Discipline:** Mathematics
 - **Subfield:** Optimal Control & Numerical PDEs
-- **Problem Category:** Curse of Dimensionality
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed SIAM/PNAS/Communications works)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–7 years
 - **Priority Score:** 3.83 / 5.00 *(Cap: 4, Comp: 4, Energy: 3.5, Sci: 4, Auto: 4, Tract: 3, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Curse of Dimensionality | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed SIAM/PNAS/Communications works)
 
 #### 1. Problem Statement
 Establish constructive neural-network approximation and sample-complexity theorems proving when value functions of high-dimensional Hamilton-Jacobi-Bellman (HJB) equations (governing continuous-time optimal control and mean-field games) can be approximated to accuracy $\varepsilon$ with parameter count and sample complexity polynomial in state dimension $d$.
@@ -1397,13 +1426,14 @@ Connects optimal control theory, viscosity solutions of PDEs, tropical/max-plus 
 
 - **Discipline:** Mathematics
 - **Subfield:** Probability & Computational Statistics
-- **Problem Category:** Sampling Complexity Lower Bounds
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed COLT/JMLR/Annals of Probability works)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–6 years
 - **Priority Score:** 3.55 / 5.00 *(Cap: 3.5, Comp: 3.5, Energy: 3, Sci: 4, Auto: 3.5, Tract: 3.5, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Sampling Complexity Lower Bounds | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed COLT/JMLR/Annals of Probability works)
 
 #### 1. Problem Statement
 Establish sharp non-asymptotic mixing-time upper and lower bounds for MCMC, Langevin, and diffusion-augmented samplers on realistic multimodal, non-log-concave high-dimensional Bayesian posteriors (such as Bayesian neural networks and mixture models), and characterize minimal structural assumptions (e.g., weak log-concavity, isoperimetry, or tempering) that restore polynomial mixing.
@@ -1448,13 +1478,14 @@ Connects probability theory (functional inequalities), statistical physics, Baye
 
 - **Discipline:** Mathematics
 - **Subfield:** High-Dimensional Statistics & Probability
-- **Problem Category:** Computational-Statistical Tradeoffs
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Established Foundation
-- **AI Relevance:** Indirect-to-Direct
-- **Evidence Quality:** High (peer-reviewed *Annals of Statistics*/COLT/STOC works)
+- **Research Maturity:** ESTABLISHED
+- **AI Relevance:** INDIRECT
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 4–8 years
 - **Priority Score:** 3.30 / 5.00 *(Cap: 3, Comp: 3.5, Energy: 3, Sci: 4, Auto: 2.5, Tract: 3.5, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Computational-Statistical Tradeoffs | Research Maturity: Established Foundation | AI Relevance: Indirect-to-Direct | Evidence Quality: High (peer-reviewed *Annals of Statistics*/COLT/STOC works)
 
 #### 1. Problem Statement
 Determine whether the conjectured computational-statistical gaps in high-dimensional Sparse PCA and $k$-order Tensor PCA (where information-theoretically optimal recovery requires $\mathrm{SNR} \sim n^{1/2}$, whereas known polynomial-time algorithms require $\mathrm{SNR} \sim n^{k/4}$ or $k^2$ sparsity) are fundamental under average-case complexity reductions or low-degree polynomial/SQ lower bounds across all algorithmic families.
@@ -1499,13 +1530,14 @@ Connects high-dimensional statistics, average-case complexity, sum-of-squares op
 
 - **Discipline:** Mathematics
 - **Subfield:** Probability & Functional Analysis
-- **Problem Category:** Mean-Field & Scaling Limits
+- **Problem Category:** Mathematical open problem
 - **Status:** OPEN
-- **Research Maturity:** Active Frontier
-- **AI Relevance:** Direct
-- **Evidence Quality:** High (peer-reviewed ICML/NeurIPS/Annals works)
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 3–6 years
 - **Priority Score:** 3.58 / 5.00 *(Cap: 4, Comp: 3.5, Energy: 3, Sci: 4, Auto: 3, Tract: 3.5, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Mean-Field & Scaling Limits | Research Maturity: Active Frontier | AI Relevance: Direct | Evidence Quality: High (peer-reviewed ICML/NeurIPS/Annals works)
 
 #### 1. Problem Statement
 Prove global convergence and $O(1/\sqrt{N})$ or $O(1/N)$ finite-width fluctuation bounds for the Maximal Update Parameterization ($\mu$P) / mean-field feature-learning limit of *multi-layer* ($L \ge 3$) neural networks and Transformers, rigorously characterizing when the infinite-width PDE/tensor-program limit predicts finite-width training dynamics.
@@ -1551,12 +1583,12 @@ Connects optimal transport, McKean-Vlasov PDEs, random matrix theory, and founda
 **Discipline:** Mathematics  
 **Subfield:** Representation Theory / Geometric Deep Learning  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.55 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 5, Auto: 3, Tract: 4, Verif: 4)*
+**Priority Score:** 3.55 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 5, Auto: 3, Tract: 4, Verif: 4)*  
 
 **1. Fundamental question**
 What are the tight minimax sample-complexity and parameter-complexity trade-offs for $G$-equivariant neural networks that simultaneously achieve universal approximation over high-dimensional symmetric spaces without incurring exponential tensor-order blowup?
@@ -1603,12 +1635,12 @@ High confidence in the representation-theoretic gap; practical impact depends on
 **Discipline:** Mathematics  
 **Subfield:** Algebraic Topology / Topological Data Analysis  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** MODERATE  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 2.80 / 5.00 *(Cap: 3, Comp: 3, Energy: 1, Sci: 4, Auto: 2, Tract: 3, Verif: 4)*
+**Priority Score:** 2.80 / 5.00 *(Cap: 3, Comp: 3, Energy: 1, Sci: 4, Auto: 2, Tract: 3, Verif: 4)*  
 
 **1. Fundamental question**
 Can computable, stable, and discriminative invariants be constructed for multiparameter persistent homology (MPH) that avoid the NP-hardness of the interleaving distance while retaining strong topological sensitivity for high-dimensional data?
@@ -1654,12 +1686,12 @@ High confidence in the mathematical barrier; AI relevance is moderate because ne
 **Discipline:** Mathematics  
 **Subfield:** Algebraic Geometry / Multilinear Algebra  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** FOUNDATIONAL  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Long-term (2033–2040)  
-**Priority Score:** 3.25 / 5.00 *(Cap: 3, Comp: 5, Energy: 4, Sci: 3, Auto: 1, Tract: 2, Verif: 5)*
+**Priority Score:** 3.25 / 5.00 *(Cap: 3, Comp: 5, Energy: 4, Sci: 3, Auto: 1, Tract: 2, Verif: 5)*  
 
 **1. Fundamental question**
 What are the exact tensor ranks and border ranks of fundamental bilinear and trilinear tensors (such as the matrix multiplication tensor $\langle n, n, n \rangle$ and attention-like 3-tensors), and what algebraic-geometric obstructions separate tensor rank from border rank?
@@ -1705,12 +1737,12 @@ High confidence in the mathematical intractability; practical AI gains require d
 **Discipline:** Mathematics  
 **Subfield:** Algebraic Geometry / Statistical Learning Theory  
 **Problem Category:** Mathematical open problem  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.65 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 5, Auto: 3, Tract: 4, Verif: 5)*
+**Priority Score:** 3.65 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 5, Auto: 3, Tract: 4, Verif: 5)*  
 
 **1. Fundamental question**
 Can the Real Log Canonical Threshold (RLCT) $\lambda$ and multiplicity $m$ of singular neural network parameter spaces (including transformers and deep residual networks) be characterized analytically or estimated with rigorous finite-sample error bounds?
@@ -1756,12 +1788,12 @@ High confidence in the mathematical foundation; extending equilibrium Bayesian S
 **Discipline:** Mathematics  
 **Subfield:** Information Geometry / Differential Geometry  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.50 / 5.00 *(Cap: 3, Comp: 5, Energy: 4, Sci: 3, Auto: 2, Tract: 4, Verif: 4)*
+**Priority Score:** 3.50 / 5.00 *(Cap: 3, Comp: 5, Energy: 4, Sci: 3, Auto: 2, Tract: 4, Verif: 4)*  
 
 **1. Fundamental question**
 How can natural gradient descent and Fisher-Rao geometry be formulated and approximated with provable convergence guarantees on singular statistical manifolds where the Fisher Information Matrix (FIM) is rank-deficient and exhibits extreme eigenvalue anisotropy?
@@ -1807,12 +1839,12 @@ High confidence in the spectral pathology of deep FIMs; practical impact depends
 **Discipline:** Mathematics  
 **Subfield:** Graph Theory / Combinatorics  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.35 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 4, Auto: 2, Tract: 4, Verif: 5)*
+**Priority Score:** 3.35 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 4, Auto: 2, Tract: 4, Verif: 5)*  
 
 **1. Fundamental question**
 What is the minimal polynomial-time hierarchy of graph invariants or subgraph-aggregation operators that strictly exceeds 1-WL (and bounded-$k$ WL) expressiveness while maintaining linear or near-linear complexity in graph size?
@@ -1858,12 +1890,12 @@ High confidence in the 1-WL ceiling; practical gains on real-world graphs also d
 **Discipline:** Mathematics  
 **Subfield:** Combinatorics / Spectral Graph Theory  
 **Problem Category:** Mathematical open problem  
-**Status:** PARTIALLY SOLVED
+**Status:** PARTIALLY SOLVED  
 **Research Maturity:** FOUNDATIONAL  
 **AI Relevance:** MODERATE  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.00 / 5.00 *(Cap: 2, Comp: 4, Energy: 4, Sci: 3, Auto: 1, Tract: 3, Verif: 5)*
+**Priority Score:** 3.00 / 5.00 *(Cap: 2, Comp: 4, Energy: 4, Sci: 3, Auto: 1, Tract: 3, Verif: 5)*  
 
 **1. Fundamental question**
 Can explicit, deterministic, polynomial-time constructions of optimal bipartite Ramanujan expanders be found for arbitrary degree $d$ and arbitrary layer sizes $(n, m)$, and what are the tight lower bounds on sparsity versus representational expressivity and gradient mixing in deep sparse networks?
@@ -1909,12 +1941,12 @@ High confidence in the mathematical theory; practical speedups on GPUs require s
 **Discipline:** Mathematics  
 **Subfield:** Combinatorics / Average-Case Complexity  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** FOUNDATIONAL  
 **AI Relevance:** MODERATE  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Long-term (2033–2040)  
-**Priority Score:** 2.95 / 5.00 *(Cap: 3, Comp: 3, Energy: 2, Sci: 4, Auto: 2, Tract: 2, Verif: 5)*
+**Priority Score:** 2.95 / 5.00 *(Cap: 3, Comp: 3, Energy: 2, Sci: 4, Auto: 2, Tract: 2, Verif: 5)*  
 
 **1. Fundamental question**
 What precisely characterizes the statistical-to-computational gaps and algorithmic phase transitions (such as the overlap gap property) in random constraint satisfaction problems ($k$-SAT, planted clique, spin-glass ground states) for polynomial-time algorithms including Sum-of-Squares and neural solvers?
@@ -1960,12 +1992,12 @@ High confidence in SoS/OGP barriers; whether structured real-world AI planning i
 **Discipline:** Mathematics  
 **Subfield:** Combinatorial Optimization  
 **Problem Category:** Algorithmic limitation  
-**Status:** PARTIALLY SOLVED
+**Status:** PARTIALLY SOLVED  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** MODERATE  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.05 / 5.00 *(Cap: 3, Comp: 4, Energy: 2, Sci: 2, Auto: 3, Tract: 4, Verif: 4)*
+**Priority Score:** 3.05 / 5.00 *(Cap: 3, Comp: 4, Energy: 2, Sci: 2, Auto: 3, Tract: 4, Verif: 4)*  
 
 **1. Fundamental question**
 What are the tightest achievable approximation ratios and polylogarithmic update-time bounds for fully dynamic and streaming submodular maximization under general matroid and $p$-system constraints?
@@ -2011,12 +2043,12 @@ High confidence in the algorithmic bounds; practical AI impact depends on whethe
 **Discipline:** Mathematics  
 **Subfield:** Mathematical Logic / Proof Complexity  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** FOUNDATIONAL  
 **AI Relevance:** MODERATE  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Fundamental unknown  
-**Priority Score:** 2.75 / 5.00 *(Cap: 4, Comp: 2, Energy: 1, Sci: 4, Auto: 2, Tract: 1, Verif: 5)*
+**Priority Score:** 2.75 / 5.00 *(Cap: 4, Comp: 2, Energy: 1, Sci: 4, Auto: 2, Tract: 1, Verif: 5)*  
 
 **1. Fundamental question**
 Do there exist families of propositional tautologies that require superpolynomial proof size in Frege ($F$) or Extended Frege ($EF$) proof systems?
@@ -2062,12 +2094,12 @@ High confidence that this is one of the deepest open problems in logic; its time
 **Discipline:** Mathematics  
 **Subfield:** Mathematical Logic / Type Theory  
 **Problem Category:** Research opportunity  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 4.00 / 5.00 *(Cap: 5, Comp: 3, Energy: 2, Sci: 5, Auto: 4, Tract: 4, Verif: 5)*
+**Priority Score:** 4.00 / 5.00 *(Cap: 5, Comp: 3, Energy: 2, Sci: 5, Auto: 4, Tract: 4, Verif: 5)*  
 
 **1. Fundamental question**
 Can formal semantic equivalence and faithful, library-coherent translation be guaranteed when mapping informal mathematical prose into dependent type theory (such as Lean's Calculus of Inductive Constructions)?
@@ -2113,12 +2145,12 @@ High confidence in both rapid near-term progress and the fundamental semantic-fa
 **Discipline:** Mathematics  
 **Subfield:** Causal Inference / Probability & Graph Theory  
 **Problem Category:** Mathematical open problem  
-**Status:** PARTIALLY SOLVED
+**Status:** PARTIALLY SOLVED  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.55 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 4, Auto: 4, Tract: 4, Verif: 4)*
+**Priority Score:** 3.55 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 4, Auto: 4, Tract: 4, Verif: 4)*  
 
 **1. Fundamental question**
 Under what general graphical and algebraic conditions is an interventional or counterfactual causal effect identifiable from observational (and partial experimental) data in cyclic Structural Causal Models (SCMs) with latent confounders and selection bias?
@@ -2164,12 +2196,12 @@ High confidence in the mathematical framework; practical impact requires bridgin
 **Discipline:** Mathematics  
 **Subfield:** Category Theory / Semantics of Computation  
 **Problem Category:** Mathematical open problem  
-**Status:** ACTIVE RESEARCH
+**Status:** ACTIVE RESEARCH  
 **Research Maturity:** EMERGING  
 **AI Relevance:** MODERATE  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Medium-term (2029–2032)  
-**Priority Score:** 3.10 / 5.00 *(Cap: 3, Comp: 3, Energy: 2, Sci: 4, Auto: 3, Tract: 3, Verif: 4)*
+**Priority Score:** 3.10 / 5.00 *(Cap: 3, Comp: 3, Energy: 2, Sci: 4, Auto: 3, Tract: 3, Verif: 4)*  
 
 **1. Fundamental question**
 Can a unified categorical semantics (combining reverse derivative categories, optics/lenses, and probabilistic monads) rigorously characterize when composed neural-symbolic and differentiable programs preserve convergence, differentiability, and compositional generalization?
@@ -2215,12 +2247,12 @@ High confidence in the mathematical coherence of existing frameworks; direct imp
 **Discipline:** Mathematics  
 **Subfield:** Model Theory / Mathematical Logic  
 **Problem Category:** Mathematical open problem  
-**Status:** OPEN
+**Status:** OPEN  
 **Research Maturity:** FOUNDATIONAL  
 **AI Relevance:** HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Fundamental unknown  
-**Priority Score:** 3.00 / 5.00 *(Cap: 3, Comp: 3, Energy: 1, Sci: 4, Auto: 4, Tract: 1, Verif: 5)*
+**Priority Score:** 3.00 / 5.00 *(Cap: 3, Comp: 3, Energy: 1, Sci: 4, Auto: 4, Tract: 1, Verif: 5)*  
 
 **1. Fundamental question**
 Is the first-order theory of the real numbers with addition, multiplication, and exponentiation—$\text{Th}(\mathbb{R}, +, \times, \exp)$, known as Tarski's exponential function problem—decidable, and what are the tightest decidable fragments applicable to verifying neural networks with smooth activations?
@@ -2266,12 +2298,12 @@ High confidence in the formal equivalence; full decidability of $\mathbb{R}_{\ex
 **Discipline:** Mathematics  
 **Subfield:** Mathematical Statistics / Learning Theory  
 **Problem Category:** Mathematical open problem  
-**Status:** PARTIALLY SOLVED
+**Status:** PARTIALLY SOLVED  
 **Research Maturity:** ESTABLISHED  
 **AI Relevance:** VERY HIGH  
 **Evidence Quality:** HIGH  
 **Timeline Outlook:** Near-term (2027–2028)  
-**Priority Score:** 3.80 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 4, Auto: 5, Tract: 4, Verif: 5)*
+**Priority Score:** 3.80 / 5.00 *(Cap: 4, Comp: 3, Energy: 2, Sci: 4, Auto: 5, Tract: 4, Verif: 5)*  
 
 **1. Fundamental question**
 What are the tightest finite-sample, distribution-free coverage and conditional-validity guarantees achievable by conformal prediction when data violate exchangeability due to unknown covariate shift, label shift, temporal non-stationarity, or agent-induced feedback loops?

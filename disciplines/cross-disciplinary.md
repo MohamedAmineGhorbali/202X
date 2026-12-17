@@ -3,6 +3,8 @@
 > Part of **[202X — Open Problems That Could Accelerate AI Progress](../README.md)**.  
 > **Entries:** 25 | **Priority Score Formula:** `0.20*Cap + 0.15*Comp + 0.15*Energy + 0.15*Sci + 0.15*Auto + 0.10*Tract + 0.10*Verif` (all dimensions on a 1–5 scale, max 5.00).
 
+> **Scoring note:** Priority Score uses the seven listed component ratings on a 1–5 scale. Any AI Impact Dimensions section uses the same ratings; any Safety rating is supplemental and unweighted, while cross-domain comments are qualitative.
+
 [← Back to Main Catalogue Overview](../README.md)
 
 ---
@@ -11,13 +13,14 @@
 
 - **Discipline:** Mathematics × Computer Science
 - **Subfield:** Automated Theorem Proving & Neuro-Symbolic Reasoning
-- **Problem Category:** Algorithmic / Formal Verification
+- **Problem Category:** Algorithmic limitation
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Competition-Grade Breakthroughs; Research-Math Nascent
-- **AI Relevance:** Critical (Eliminates reasoning hallucinations via machine-checkable proofs)
-- **Evidence Quality:** High (Peer-reviewed *Nature* 2024, 2025; NeurIPS 2023)
-- **Timeline Outlook:** 2026–2030
+- **Research Maturity:** EMERGING
+- **AI Relevance:** CRITICAL
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2030
 - **Priority Score:** 4.05 / 5.00 *(Cap: 4.5, Comp: 3.5, Energy: 2.5, Sci: 4.5, Auto: 4.5, Tract: 4, Verif: 5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Algorithmic / Formal Verification | Research Maturity: Competition-Grade Breakthroughs; Research-Math Nascent | AI Relevance: Critical (Eliminates reasoning hallucinations via machine-checkable proofs) | Evidence Quality: High (Peer-reviewed *Nature* 2024, 2025; NeurIPS 2023)
 
 #### 1. Core Problem Statement
 How to bridge the semantic gap between informal, intuition-driven mathematical reasoning and formal, machine-verified proof assistants (such as Lean) at the scale of open research mathematics rather than bounded competition problems. Current systems struggle to auto-formalize novel definitions, retrieve relevant lemmas across vast libraries, and synthesize deep multi-step proofs without massive test-time search.
@@ -50,14 +53,14 @@ Pure mathematics supplies the conceptual abstractions, structural conjectures, a
 - **2027:** >50% pass rate on formalized undergraduate/early-graduate benchmark theorems (e.g., Mathlib-level) with automated lemma discovery.
 - **2029:** First AI-synthesized, Lean-verified proof of a previously open research-level mathematical lemma or conjecture.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 9** — Unlocks reliable multi-step symbolic and mathematical reasoning.
-- **Compute Efficiency (`Comp`): 7** — Hierarchical lemmas cut search trees, though test-time RL remains costly.
-- **Energy Efficiency (`Energy`): 5** — High search compute per proof, offset by reuse of verified libraries.
-- **Scientific Acceleration (`Sci`): 9** — Directly accelerates pure mathematics and formalizable sciences.
-- **Autonomy (`Auto`): 9** — Provides an exact, self-contained correctness oracle (Lean).
-- **Tractability (`Tract`): 8** — Clear benchmark progression from IMO to research math.
-- **Verifiability (`Verif`): 10** — 100% machine-checkable proof certificates.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4.5** — Unlocks reliable multi-step symbolic and mathematical reasoning.
+- **Compute Efficiency (`Comp`): 3.5** — Hierarchical lemmas cut search trees, though test-time RL remains costly.
+- **Energy Efficiency (`Energy`): 2.5** — High search compute per proof, offset by reuse of verified libraries.
+- **Scientific Acceleration (`Sci`): 4.5** — Directly accelerates pure mathematics and formalizable sciences.
+- **Autonomy (`Auto`): 4.5** — Provides an exact, self-contained correctness oracle (Lean).
+- **Tractability (`Tract`): 4** — Clear benchmark progression from IMO to research math.
+- **Verifiability (`Verif`): 5** — 100% machine-checkable proof certificates.
 - **Safety / Alignment Impact:** High positive impact via formal verification of AI-generated code and safety invariants.
 
 #### 9. Cross-Links
@@ -69,13 +72,14 @@ Pure mathematics supplies the conceptual abstractions, structural conjectures, a
 
 - **Discipline:** Mathematics × Computer Science
 - **Subfield:** Evolutionary Computation & Extremal Combinatorics
-- **Problem Category:** Algorithmic / Discovery
+- **Problem Category:** Algorithmic limitation
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Peer-Reviewed Proof of Concept (*Nature* 2024)
-- **AI Relevance:** High (Transforms LLMs from answer generators into interpretable algorithm evolvers)
-- **Evidence Quality:** High (Peer-reviewed *Nature*, January 2024)
-- **Timeline Outlook:** 2025–2029
+- **Research Maturity:** EMERGING
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2029
 - **Priority Score:** 3.98 / 5.00 *(Cap: 4, Comp: 4, Energy: 3, Sci: 4.5, Auto: 4, Tract: 4, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Algorithmic / Discovery | Research Maturity: Peer-Reviewed Proof of Concept (*Nature* 2024) | AI Relevance: High (Transforms LLMs from answer generators into interpretable algorithm evolvers) | Evidence Quality: High (Peer-reviewed *Nature*, January 2024)
 
 #### 1. Core Problem Statement
 How to generalize LLM-guided evolutionary program search ("searching in function space") from isolated combinatorial problems with fast deterministic evaluators to broad classes of open mathematical bounds, NP-hard heuristics, and continuous scientific optimization problems where evaluators are noisy or expensive.
@@ -106,14 +110,14 @@ Extremal combinatorics and discrete mathematics define the structural conjecture
 - **2027:** Discovery of new state-of-the-art bounds on at least 5 open combinatorial or coding-theory benchmarks.
 - **2028:** Automated discovery of production-deployed data-center scheduling or memory-allocation heuristics beating human baselines by >10%.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Generates novel, non-trivial algorithmic constructions.
-- **Compute Efficiency (`Comp`): 8** — Directly optimizes packing, scheduling, and algorithmic constants.
-- **Energy Efficiency (`Energy`): 6** — Search loop uses moderate inference, but outputs yield runtime savings.
-- **Scientific Acceleration (`Sci`): 9** — Proven to break open mathematical records.
-- **Autonomy (`Auto`): 8** — Closed-loop mutation and evaluation without human intervention.
-- **Tractability (`Tract`): 8** — Already validated in *Nature* 2024; clear engineering path.
-- **Verifiability (`Verif`): 9** — Outputs are deterministic, executable, inspectable programs.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Generates novel, non-trivial algorithmic constructions.
+- **Compute Efficiency (`Comp`): 4** — Directly optimizes packing, scheduling, and algorithmic constants.
+- **Energy Efficiency (`Energy`): 3** — Search loop uses moderate inference, but outputs yield runtime savings.
+- **Scientific Acceleration (`Sci`): 4.5** — Proven to break open mathematical records.
+- **Autonomy (`Auto`): 4** — Closed-loop mutation and evaluation without human intervention.
+- **Tractability (`Tract`): 4** — Already validated in *Nature* 2024; clear engineering path.
+- **Verifiability (`Verif`): 4.5** — Outputs are deterministic, executable, inspectable programs.
 - **Safety / Alignment Impact:** High transparency because discovered artifacts are readable code.
 
 #### 9. Cross-Links
@@ -125,13 +129,14 @@ Extremal combinatorics and discrete mathematics define the structural conjecture
 
 - **Discipline:** Mathematics × Computer Science
 - **Subfield:** Algebraic Complexity Theory & Compiler/Kernel Optimization
-- **Problem Category:** Algorithmic / Hardware-Software Co-Design
+- **Problem Category:** Algorithmic limitation
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Peer-Reviewed Breakthrough (*Nature* 2022)
-- **AI Relevance:** Critical (Matrix multiplication underpins virtually all deep learning compute)
-- **Evidence Quality:** High (Peer-reviewed *Nature*, 2022)
-- **Timeline Outlook:** 2025–2030
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** CRITICAL
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2030
 - **Priority Score:** 4.15 / 5.00 *(Cap: 4, Comp: 5, Energy: 4.5, Sci: 4, Auto: 3.5, Tract: 3.5, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Algorithmic / Hardware-Software Co-Design | Research Maturity: Peer-Reviewed Breakthrough (*Nature* 2022) | AI Relevance: Critical (Matrix multiplication underpins virtually all deep learning compute) | Evidence Quality: High (Peer-reviewed *Nature*, 2022)
 
 #### 1. Core Problem Statement
 How to scale reinforcement-learning and algebraic search methods beyond small fixed-size tensors ($4 \times 4$ or $5 \times 5$ matrices) to discover asymptotically faster subquadratic bilinear algorithms and hardware-specific low-latency kernels for large-scale AI workloads (attention, convolutions, and structured linear layers).
@@ -140,7 +145,7 @@ How to scale reinforcement-learning and algebraic search methods beyond small fi
 Algebraic complexity theory and multilinear algebra define tensor rank decompositions over finite and real fields, while computer science provides deep RL over massive action spaces ($>10^{12}$) and hardware-aware latency profiling on GPUs/TPUs.
 
 #### 3. Current State of Knowledge & Verified Literature
-- **AlphaTensor** (Fawzi et al., *Nature*, 2022, *"Discovering faster matrix multiplication algorithms with reinforcement learning"*, Google DeepMind) framed matrix multiplication tensor decomposition as a single-player game (*TensorGame*). It discovered algorithms for $4 \times 4$ matrices over finite fields requiring fewer multiplications than Strassen's two-level algorithm for the first time in 50 years, and generated custom GPU/TPU-tailored algorithms minimizing hardware latency.
+- **AlphaTensor** (Fawzi et al., *Nature*, 2022, *[Discovering faster matrix multiplication algorithms with reinforcement learning](https://scholar.google.com/scholar?q=Discovering%20faster%20matrix%20multiplication%20algorithms%20with%20reinforcement%20learning)*, Google DeepMind) framed matrix multiplication tensor decomposition as a single-player game (*TensorGame*). It discovered algorithms for $4 \times 4$ matrices over finite fields requiring fewer multiplications than Strassen's two-level algorithm for the first time in 50 years, and generated custom GPU/TPU-tailored algorithms minimizing hardware latency.
 
 #### 4. Key Technical & Theoretical Bottlenecks
 - **Combinatorial explosion:** Action spaces grow super-exponentially with tensor dimension, limiting direct RL to small base cases.
@@ -162,14 +167,14 @@ Algebraic complexity theory and multilinear algebra define tensor rank decomposi
 - **2027:** Discovery of numerically stable BF16/FP8 matrix-multiplication kernels beating cuBLAS/CUTLASS on next-gen GPU architectures by >5% wall-clock latency.
 - **2029:** Improved asymptotic exponent $\omega$ upper bounds or new practical subquadratic tensor-contraction schemes validated at cluster scale.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Unlocks larger models and longer contexts within fixed compute budgets.
-- **Compute Efficiency (`Comp`): 10** — Directly targets the core arithmetic bottleneck of AI.
-- **Energy Efficiency (`Energy`): 9** — Fewer operations and lower latency translate directly to lower datacenter power.
-- **Scientific Acceleration (`Sci`): 8** — Accelerates all linear-algebra-bound scientific simulations.
-- **Autonomy (`Auto`): 7** — Automated search with exact algebraic verification.
-- **Tractability (`Tract`): 7** — Hard scaling beyond $5 \times 5$, but hardware-specific kernel search is tractable.
-- **Verifiability (`Verif`): 9** — Algebraic identities are 100% verifiable; numerical stability is empirically testable.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Unlocks larger models and longer contexts within fixed compute budgets.
+- **Compute Efficiency (`Comp`): 5** — Directly targets the core arithmetic bottleneck of AI.
+- **Energy Efficiency (`Energy`): 4.5** — Fewer operations and lower latency translate directly to lower datacenter power.
+- **Scientific Acceleration (`Sci`): 4** — Accelerates all linear-algebra-bound scientific simulations.
+- **Autonomy (`Auto`): 3.5** — Automated search with exact algebraic verification.
+- **Tractability (`Tract`): 3.5** — Hard scaling beyond $5 \times 5$, but hardware-specific kernel search is tractable.
+- **Verifiability (`Verif`): 4.5** — Algebraic identities are 100% verifiable; numerical stability is empirically testable.
 - **Safety / Alignment Impact:** Neutral/positive (pure efficiency multiplier).
 
 #### 9. Cross-Links
@@ -181,13 +186,14 @@ Algebraic complexity theory and multilinear algebra define tensor rank decomposi
 
 - **Discipline:** Mathematics × Computer Science
 - **Subfield:** Experimental Mathematics & Symbolic Discovery
-- **Problem Category:** Algorithmic / Discovery
+- **Problem Category:** Algorithmic limitation
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Peer-Reviewed Proof of Concept (*Nature* 2021)
-- **AI Relevance:** Medium-High (Tests automated hypothesis generation without prior human intuition)
-- **Evidence Quality:** High (Peer-reviewed *Nature*, 2021)
-- **Timeline Outlook:** 2026–2032
+- **Research Maturity:** EMERGING
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2032
 - **Priority Score:** 3.50 / 5.00 *(Cap: 3.5, Comp: 3, Energy: 2.5, Sci: 4.5, Auto: 4, Tract: 3.5, Verif: 3.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Algorithmic / Discovery | Research Maturity: Peer-Reviewed Proof of Concept (*Nature* 2021) | AI Relevance: Medium-High (Tests automated hypothesis generation without prior human intuition) | Evidence Quality: High (Peer-reviewed *Nature*, 2021)
 
 #### 1. Core Problem Statement
 How to systematically pair high-precision numerical conjecture generators (which discover identities for $\pi$, $e$, Catalan's constant, and Riemann zeta values via numerical matching) with automated symbolic proof engines, transforming empirical numerical coincidences into proven theorems across broader classes of special functions and algebraic invariants.
@@ -216,14 +222,14 @@ Analytic number theory and special-function mathematics define the target consta
 - **2027:** Automated conjecture-and-proof pipeline that both discovers and formally verifies >50 new continued-fraction or series identities.
 - **2030:** Application of numerical-to-symbolic conjecture generation to open constants in mathematical physics (e.g., Feynman integral periods).
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 7** — Advances automated hypothesis formation.
-- **Compute Efficiency (`Comp`): 6** — Moderate search compute; fast numerical evaluation.
-- **Energy Efficiency (`Energy`): 5** — Minor direct energy impact.
-- **Scientific Acceleration (`Sci`): 9** — High value for number theory and mathematical physics.
-- **Autonomy (`Auto`): 8** — Autonomous conjecture discovery; needs proof coupling for full closure.
-- **Tractability (`Tract`): 7** — Demonstrated in *Nature* 2021.
-- **Verifiability (`Verif`): 7** — High-precision numerical verification is easy; formal proof remains harder.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 3.5** — Advances automated hypothesis formation.
+- **Compute Efficiency (`Comp`): 3** — Moderate search compute; fast numerical evaluation.
+- **Energy Efficiency (`Energy`): 2.5** — Minor direct energy impact.
+- **Scientific Acceleration (`Sci`): 4.5** — High value for number theory and mathematical physics.
+- **Autonomy (`Auto`): 4** — Autonomous conjecture discovery; needs proof coupling for full closure.
+- **Tractability (`Tract`): 3.5** — Demonstrated in *Nature* 2021.
+- **Verifiability (`Verif`): 3.5** — High-precision numerical verification is easy; formal proof remains harder.
 - **Safety / Alignment Impact:** Low risk, pure mathematical discovery.
 
 #### 9. Cross-Links
@@ -235,13 +241,14 @@ Analytic number theory and special-function mathematics define the target consta
 
 - **Discipline:** Physics × Computer Science
 - **Subfield:** Statistical Mechanics & Probabilistic Hardware Architecture
-- **Problem Category:** Hardware / Algorithmic Co-Design
+- **Problem Category:** Research opportunity
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Early Experimental Prototypes (*Nature Communications* 2025)
-- **AI Relevance:** Critical (Targets energy wall of diffusion models, Bayesian inference, and matrix inversion)
-- **Evidence Quality:** High (Peer-reviewed *Nature Communications* April 2025; arXiv 2023–2025)
-- **Timeline Outlook:** 2026–2031
+- **Research Maturity:** EMERGING
+- **AI Relevance:** CRITICAL
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2031
 - **Priority Score:** 4.15 / 5.00 *(Cap: 4, Comp: 4.5, Energy: 5, Sci: 4, Auto: 3.5, Tract: 4, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Hardware / Algorithmic Co-Design | Research Maturity: Early Experimental Prototypes (*Nature Communications* 2025) | AI Relevance: Critical (Targets energy wall of diffusion models, Bayesian inference, and matrix inversion) | Evidence Quality: High (Peer-reviewed *Nature Communications* April 2025; arXiv 2023–2025)
 
 #### 1. Core Problem Statement
 How to scale continuous-variable thermodynamic computers—which harness physical thermal and electrical fluctuations governed by Langevin dynamics rather than digital pseudorandom number generators—from small proof-of-concept RLC boards to large-scale, programmable silicon architectures capable of executing generative diffusion sampling, Bayesian uncertainty quantification, and linear algebra at orders-of-magnitude lower energy than GPUs.
@@ -273,14 +280,14 @@ Statistical mechanics and nonequilibrium thermodynamics govern the stochastic di
 - **2027:** Integrated silicon SPU/TSU prototype with >1,000 programmable coupled stochastic nodes demonstrating >100× energy reduction over GPU baselines on Boltzmann/diffusion sampling.
 - **2030:** Hybrid thermodynamic-digital accelerator deployed for commercial generative modeling or Bayesian scientific inference.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Unlocks native probabilistic and uncertainty-aware AI at scale.
-- **Compute Efficiency (`Comp`): 9** — Replaces iterative digital Monte Carlo/matrix inversion with physical relaxation.
-- **Energy Efficiency (`Energy`): 10** — Directly converts ambient thermal noise into computational work.
-- **Scientific Acceleration (`Sci`): 8** — Accelerates Bayesian inverse problems and statistical physics sampling.
-- **Autonomy (`Auto`): 7** — Hardware executes sampling autonomously once programmed.
-- **Tractability (`Tract`): 8** — PCB prototypes already peer-reviewed; silicon scaling underway.
-- **Verifiability (`Verif`): 8** — Output distributions can be statistically verified against exact target measures.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Unlocks native probabilistic and uncertainty-aware AI at scale.
+- **Compute Efficiency (`Comp`): 4.5** — Replaces iterative digital Monte Carlo/matrix inversion with physical relaxation.
+- **Energy Efficiency (`Energy`): 5** — Directly converts ambient thermal noise into computational work.
+- **Scientific Acceleration (`Sci`): 4** — Accelerates Bayesian inverse problems and statistical physics sampling.
+- **Autonomy (`Auto`): 3.5** — Hardware executes sampling autonomously once programmed.
+- **Tractability (`Tract`): 4** — PCB prototypes already peer-reviewed; silicon scaling underway.
+- **Verifiability (`Verif`): 4** — Output distributions can be statistically verified against exact target measures.
 - **Safety / Alignment Impact:** Positive via native, affordable uncertainty quantification (reducing overconfident hallucinations).
 
 #### 9. Cross-Links
@@ -292,13 +299,14 @@ Statistical mechanics and nonequilibrium thermodynamics govern the stochastic di
 
 - **Discipline:** Physics × Computer Science
 - **Subfield:** Integrated Photonics & Physical Neural Training
-- **Problem Category:** Hardware / Algorithmic Co-Design
+- **Problem Category:** Research opportunity
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Experimental Chip Prototypes (*Science* 2023, *Nature* 2024, *Nature* 2026)
-- **AI Relevance:** Critical (Eliminates digital GPU training dependency and sim-to-real mismatch in optical AI)
-- **Evidence Quality:** High (Peer-reviewed *Science* 2023; *Nature* 2024, 2026)
-- **Timeline Outlook:** 2026–2031
+- **Research Maturity:** EMERGING
+- **AI Relevance:** CRITICAL
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2031
 - **Priority Score:** 4.15 / 5.00 *(Cap: 4, Comp: 4.5, Energy: 5, Sci: 3.5, Auto: 4, Tract: 4, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Hardware / Algorithmic Co-Design | Research Maturity: Experimental Chip Prototypes (*Science* 2023, *Nature* 2024, *Nature* 2026) | AI Relevance: Critical (Eliminates digital GPU training dependency and sim-to-real mismatch in optical AI) | Evidence Quality: High (Peer-reviewed *Science* 2023; *Nature* 2024, 2026)
 
 #### 1. Core Problem Statement
 How to scale *in situ* and fully-forward optical training methods—where gradients and weight updates are computed directly inside physical photonic integrated circuits (PICs) without offloading to digital GPUs—to deep, multi-million/billion-parameter neural architectures while maintaining robustness against fabrication variations, thermal crosstalk, and optical nonlinearities.
@@ -331,14 +339,14 @@ Wave optics, Lorentz reciprocity, and silicon photonics govern Mach-Zehnder inte
 - **2027:** Integrated photonic chip with >10,000 trainable optical parameters trained end-to-end *in situ* at >10× better energy-delay product than digital CMOS.
 - **2030:** Multi-chip WDM photonic accelerator executing both inference and fine-tuning of >100M-parameter models.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Enables ultra-low-latency, high-bandwidth neural processing.
-- **Compute Efficiency (`Comp`): 9** — Exploits passive wave interference and WDM parallelism.
-- **Energy Efficiency (`Energy`): 10** — Photonic linear algebra avoids capacitive wire-charging losses.
-- **Scientific Acceleration (`Sci`): 7** — High impact on optical computing and physical neural systems.
-- **Autonomy (`Auto`): 8** — On-chip training removes digital host-in-the-loop calibration.
-- **Tractability (`Tract`): 8** — Rapidly advancing from *Science* 2023 to *Nature* 2026 demonstrations.
-- **Verifiability (`Verif`): 8** — Measurable accuracy and energy-per-MAC benchmarks.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Enables ultra-low-latency, high-bandwidth neural processing.
+- **Compute Efficiency (`Comp`): 4.5** — Exploits passive wave interference and WDM parallelism.
+- **Energy Efficiency (`Energy`): 5** — Photonic linear algebra avoids capacitive wire-charging losses.
+- **Scientific Acceleration (`Sci`): 3.5** — High impact on optical computing and physical neural systems.
+- **Autonomy (`Auto`): 4** — On-chip training removes digital host-in-the-loop calibration.
+- **Tractability (`Tract`): 4** — Rapidly advancing from *Science* 2023 to *Nature* 2026 demonstrations.
+- **Verifiability (`Verif`): 4** — Measurable accuracy and energy-per-MAC benchmarks.
 - **Safety / Alignment Impact:** Neutral/positive (hardware efficiency enabler).
 
 #### 9. Cross-Links
@@ -350,13 +358,14 @@ Wave optics, Lorentz reciprocity, and silicon photonics govern Mach-Zehnder inte
 
 - **Discipline:** Physics × Computer Science
 - **Subfield:** Thermodynamics of Computation & Low-Power Hardware
-- **Problem Category:** Hardware / Theoretical Physics
+- **Problem Category:** Research opportunity
 - **Status:** ENGINEERING BOTTLENECK
-- **Research Maturity:** Early Hardware Startups & Theoretical Bounds
-- **AI Relevance:** High (Addresses long-term physical energy ceiling of post-Moore AI scaling)
-- **Evidence Quality:** Medium-High (Foundational physics + recent arXiv thermodynamic DNN bounds; startup engineering)
+- **Research Maturity:** EMERGING
+- **AI Relevance:** HIGH
+- **Evidence Quality:** MEDIUM
 - **Timeline Outlook:** 2028–2035
 - **Priority Score:** 3.65 / 5.00 *(Cap: 3, Comp: 3.5, Energy: 5, Sci: 3.5, Auto: 3, Tract: 3.5, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Hardware / Theoretical Physics | Research Maturity: Early Hardware Startups & Theoretical Bounds | AI Relevance: High (Addresses long-term physical energy ceiling of post-Moore AI scaling) | Evidence Quality: Medium-High (Foundational physics + recent arXiv thermodynamic DNN bounds; startup engineering)
 
 #### 1. Core Problem Statement
 How to design practical, high-clock-rate adiabatic and logically reversible CMOS/resonant circuits that recycle switching charge to bypass capacitive $CV^2$ dissipation and approach Landauer's thermodynamic limit ($E \ge k_B T \ln 2$ per erased bit) for AI inference and training, while quantifying the fundamental thermodynamic cost of noisy gradient-based learning.
@@ -388,14 +397,14 @@ Statistical physics and information thermodynamics establish Landauer's principl
 - **2028:** Silicon demonstration of a reversible/adiabatic matrix-multiply or transformer-inference tile achieving >10× lower energy per operation than iso-node standard CMOS.
 - **2032:** Commercial deployment of resonant-clocked adiabatic accelerators for high-volume AI inference.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 6** — Primarily an efficiency/scaling enabler rather than a direct algorithmic leap.
-- **Compute Efficiency (`Comp`): 7** — High throughput requires careful pipelining to offset adiabatic ramp times.
-- **Energy Efficiency (`Energy`): 10** — Directly attacks the fundamental physics of compute heat dissipation.
-- **Scientific Acceleration (`Sci`): 7** — Advances non-equilibrium thermodynamics of information.
-- **Autonomy (`Auto`): 6** — Hardware substrate enabler.
-- **Tractability (`Tract`): 7** — Resonant CMOS prototypes exist; scaling to full AI accelerators is challenging.
-- **Verifiability (`Verif`): 9** — Power dissipation and reversibility are directly measurable.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 3** — Primarily an efficiency/scaling enabler rather than a direct algorithmic leap.
+- **Compute Efficiency (`Comp`): 3.5** — High throughput requires careful pipelining to offset adiabatic ramp times.
+- **Energy Efficiency (`Energy`): 5** — Directly attacks the fundamental physics of compute heat dissipation.
+- **Scientific Acceleration (`Sci`): 3.5** — Advances non-equilibrium thermodynamics of information.
+- **Autonomy (`Auto`): 3** — Hardware substrate enabler.
+- **Tractability (`Tract`): 3.5** — Resonant CMOS prototypes exist; scaling to full AI accelerators is challenging.
+- **Verifiability (`Verif`): 4.5** — Power dissipation and reversibility are directly measurable.
 - **Safety / Alignment Impact:** Positive environmental and energy-sustainability impact.
 
 #### 9. Cross-Links
@@ -407,13 +416,14 @@ Statistical physics and information thermodynamics establish Landauer's principl
 
 - **Discipline:** Physics × Computer Science
 - **Subfield:** Nonlinear Optics, Quantum/Thermal Annealing & Combinatorial Optimization
-- **Problem Category:** Hardware / Algorithmic
+- **Problem Category:** Research opportunity
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Experimental Systems & Benchmarking (*Nature Reviews Physics* 2022)
-- **AI Relevance:** High (Accelerates discrete optimization, Boltzmann sampling, and neuro-symbolic constraint solving)
-- **Evidence Quality:** High (Peer-reviewed *Nature Reviews Physics*, 2022)
-- **Timeline Outlook:** 2026–2031
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2031
 - **Priority Score:** 3.90 / 5.00 *(Cap: 3.5, Comp: 4.5, Energy: 4, Sci: 4, Auto: 3.5, Tract: 3.5, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Hardware / Algorithmic | Research Maturity: Experimental Systems & Benchmarking (*Nature Reviews Physics* 2022) | AI Relevance: High (Accelerates discrete optimization, Boltzmann sampling, and neuro-symbolic constraint solving) | Evidence Quality: High (Peer-reviewed *Nature Reviews Physics*, 2022)
 
 #### 1. Core Problem Statement
 How to scale physical Ising machines—including optical Coherent Ising Machines (CIMs), simulated bifurcation processors, spintronic thermal annealers, and quantum annealers—to solve dense, high-precision NP-hard combinatorial optimization problems with provable or empirically superior Time-to-Solution (TTS) scaling compared to classical heuristic algorithms on GPUs.
@@ -422,7 +432,7 @@ How to scale physical Ising machines—including optical Coherent Ising Machines
 Statistical physics and nonlinear optics provide the Ising Hamiltonian $H = -\sum_{i<j} J_{ij}\sigma_i\sigma_j - \sum_i h_i \sigma_i$, Degenerate Optical Parametric Oscillators (DOPOs), and phase-transition dynamics, while computer science supplies NP-hardness reductions, benchmarking against branch-and-bound/tabu search, and hybrid ML-optimization pipelines.
 
 #### 3. Current State of Knowledge & Verified Literature
-- **Ising Machines Review** (Mohseni, McMahon & Byrnes, *Nature Reviews Physics*, 2022, *"Ising machines as hardware solvers of combinatorial optimization problems"*) established a standardized taxonomy comparing optical CIMs, classical thermal annealers, and quantum annealers using Success Probability, Time-to-Solution (TTS), and $N$-spin scaling relations.
+- **Ising Machines Review** (Mohseni, McMahon & Byrnes, *Nature Reviews Physics*, 2022, *[Ising machines as hardware solvers of combinatorial optimization problems](https://scholar.google.com/scholar?q=Ising%20machines%20as%20hardware%20solvers%20of%20combinatorial%20optimization%20problems)*) established a standardized taxonomy comparing optical CIMs, classical thermal annealers, and quantum annealers using Success Probability, Time-to-Solution (TTS), and $N$-spin scaling relations.
 
 #### 4. Key Technical & Theoretical Bottlenecks
 - **Spin-glass freezing & local minima:** Physical annealers still suffer from critical slowing down and trapping in rugged energy landscapes for frustrated instances.
@@ -444,14 +454,14 @@ Statistical physics and nonlinear optics provide the Ising Hamiltonian $H = -\su
 - **2027:** Integrated optoelectronic or CMOS-spintronic Ising machine demonstrating >10× TTS or energy-to-solution advantage over A100/H100 GPUs on dense >5,000-variable Max-Cut/QUBO benchmarks.
 - **2030:** Deployment of Ising co-processors in EDA chip-design or discrete AI planning loops.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 7** — Strengthens discrete planning and constraint satisfaction.
-- **Compute Efficiency (`Comp`): 9** — Native analog relaxation for NP-hard search.
-- **Energy Efficiency (`Energy`): 8** — Optical/spintronic relaxation avoids digital branch-and-bound overhead.
-- **Scientific Acceleration (`Sci`): 8** — Impacts logistics, molecular docking, and statistical physics.
-- **Autonomy (`Auto`): 7** — Hardware solver operates autonomously once QUBO is compiled.
-- **Tractability (`Tract`): 7** — Strong prototypes exist; beating tuned GPU heuristics at scale is the key hurdle.
-- **Verifiability (`Verif`): 9** — Candidate solutions are trivially verifiable in polynomial time.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 3.5** — Strengthens discrete planning and constraint satisfaction.
+- **Compute Efficiency (`Comp`): 4.5** — Native analog relaxation for NP-hard search.
+- **Energy Efficiency (`Energy`): 4** — Optical/spintronic relaxation avoids digital branch-and-bound overhead.
+- **Scientific Acceleration (`Sci`): 4** — Impacts logistics, molecular docking, and statistical physics.
+- **Autonomy (`Auto`): 3.5** — Hardware solver operates autonomously once QUBO is compiled.
+- **Tractability (`Tract`): 3.5** — Strong prototypes exist; beating tuned GPU heuristics at scale is the key hurdle.
+- **Verifiability (`Verif`): 4.5** — Candidate solutions are trivially verifiable in polynomial time.
 - **Safety / Alignment Impact:** Neutral/positive.
 
 #### 9. Cross-Links
@@ -463,13 +473,14 @@ Statistical physics and nonlinear optics provide the Ising Hamiltonian $H = -\su
 
 - **Discipline:** Physics × Computer Science
 - **Subfield:** Scientific Machine Learning & Operator Learning
-- **Problem Category:** Algorithmic / Modeling
+- **Problem Category:** Algorithmic limitation
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Widely Adopted Foundation Methods (ICLR 2021, *Nature Reviews Physics* 2021)
-- **AI Relevance:** Critical (Unlocks orders-of-magnitude faster physical simulation for world models and engineering)
-- **Evidence Quality:** High (Peer-reviewed ICLR 2021; *Nature Reviews Physics*, 2021)
-- **Timeline Outlook:** 2025–2029
+- **Research Maturity:** ESTABLISHED
+- **AI Relevance:** CRITICAL
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2029
 - **Priority Score:** 4.03 / 5.00 *(Cap: 4, Comp: 4.5, Energy: 4, Sci: 4.5, Auto: 3.5, Tract: 4, Verif: 3.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Algorithmic / Modeling | Research Maturity: Widely Adopted Foundation Methods (ICLR 2021, *Nature Reviews Physics* 2021) | AI Relevance: Critical (Unlocks orders-of-magnitude faster physical simulation for world models and engineering) | Evidence Quality: High (Peer-reviewed ICLR 2021; *Nature Reviews Physics*, 2021)
 
 #### 1. Core Problem Statement
 How to combine the resolution-invariance and infinite-dimensional function-space generalization of neural operators with the conservation-law guarantees and low-data inverse-problem capability of physics-informed neural networks (PINNs), so that surrogate solvers remain stable, accurate, and physically consistent across extreme multi-scale regimes (e.g., turbulence, plasma physics, climate, and continuum mechanics) over long rollouts.
@@ -501,14 +512,14 @@ Continuum physics and PDE theory supply conservation laws, boundary conditions, 
 - **2027:** Multi-physics neural operator matching DNS/LES accuracy on 3D turbulent flows over >1,000 rollout steps with <1% conservation-law drift at >100× speedup.
 - **2029:** Routine replacement of classical CFD/FEA inner loops in autonomous engineering design workflows.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Gives AI systems fast, physically consistent simulation capabilities.
-- **Compute Efficiency (`Comp`): 9** — Orders-of-magnitude speedup over classical numerical solvers.
-- **Energy Efficiency (`Energy`): 8** — Drastically reduces HPC cluster energy for PDE workloads.
-- **Scientific Acceleration (`Sci`): 9** — Broadly accelerates fluid dynamics, climate, fusion, and mechanics.
-- **Autonomy (`Auto`): 7** — Enables fast inner-loop simulation for autonomous design agents.
-- **Tractability (`Tract`): 8** — Strong theoretical and empirical foundations already established.
-- **Verifiability (`Verif`): 7** — Checkable against PDE residuals and conservation laws, though OOD bounds remain open.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Gives AI systems fast, physically consistent simulation capabilities.
+- **Compute Efficiency (`Comp`): 4.5** — Orders-of-magnitude speedup over classical numerical solvers.
+- **Energy Efficiency (`Energy`): 4** — Drastically reduces HPC cluster energy for PDE workloads.
+- **Scientific Acceleration (`Sci`): 4.5** — Broadly accelerates fluid dynamics, climate, fusion, and mechanics.
+- **Autonomy (`Auto`): 3.5** — Enables fast inner-loop simulation for autonomous design agents.
+- **Tractability (`Tract`): 4** — Strong theoretical and empirical foundations already established.
+- **Verifiability (`Verif`): 3.5** — Checkable against PDE residuals and conservation laws, though OOD bounds remain open.
 - **Safety / Alignment Impact:** Positive (interpretable physical constraints).
 
 #### 9. Cross-Links
@@ -520,13 +531,14 @@ Continuum physics and PDE theory supply conservation laws, boundary conditions, 
 
 - **Discipline:** Physics × Materials Science
 - **Subfield:** Quantum Many-Body Physics & Ab Initio Quantum Chemistry
-- **Problem Category:** Modeling / Computational Physics
+- **Problem Category:** Research opportunity
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Peer-Reviewed Breakthroughs (*Science* 2017, *Phys. Rev. Res.* 2020, *Science* 2024)
-- **AI Relevance:** High (Solves quantum many-body bottleneck for materials and quantum hardware design)
-- **Evidence Quality:** High (Peer-reviewed *Science* 2017, 2024; *Physical Review Research* 2020)
-- **Timeline Outlook:** 2026–2031
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2031
 - **Priority Score:** 3.90 / 5.00 *(Cap: 4, Comp: 3.5, Energy: 3, Sci: 5, Auto: 3.5, Tract: 4, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Modeling / Computational Physics | Research Maturity: Peer-Reviewed Breakthroughs (*Science* 2017, *Phys. Rev. Res.* 2020, *Science* 2024) | AI Relevance: High (Solves quantum many-body bottleneck for materials and quantum hardware design) | Evidence Quality: High (Peer-reviewed *Science* 2017, 2024; *Physical Review Research* 2020)
 
 #### 1. Core Problem Statement
 How to scale antisymmetric Neural Quantum States (NQS) and fermionic neural networks—capable of solving the many-electron Schrödinger equation from first principles without hand-crafted basis sets—to large, strongly correlated periodic solids, high-temperature superconductors, and complex excited-state manifolds where Density Functional Theory (DFT) fails qualitatively.
@@ -559,14 +571,14 @@ Quantum many-body physics provides the variational principle, Pauli antisymmetry
 - **2027:** Ab initio NQS calculation of strongly correlated periodic unit cells (>100 electrons) matching experimental band gaps and magnetic order within chemical accuracy.
 - **2030:** NQS-driven active-learning loop predicting a new superconducting or strongly correlated quantum phase verified experimentally.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Breaks classical basis-set limits in quantum simulation.
-- **Compute Efficiency (`Comp`): 7** — Better scaling than exact diagonalization/CCSD(T), though still VMC-heavy.
-- **Energy Efficiency (`Energy`): 6** — High HPC cost per system, amortized when distilling into MLIPs.
-- **Scientific Acceleration (`Sci`): 10** — Transformative for condensed matter, catalysis, and quantum chemistry.
-- **Autonomy (`Auto`): 7** — Variational energy provides an exact, parameter-free objective.
-- **Tractability (`Tract`): 8** — Rapidly advancing from 2020 to *Science* 2024.
-- **Verifiability (`Verif`): 9** — Upper-bound variational principle guarantees rigorous benchmarking.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Breaks classical basis-set limits in quantum simulation.
+- **Compute Efficiency (`Comp`): 3.5** — Better scaling than exact diagonalization/CCSD(T), though still VMC-heavy.
+- **Energy Efficiency (`Energy`): 3** — High HPC cost per system, amortized when distilling into MLIPs.
+- **Scientific Acceleration (`Sci`): 5** — Transformative for condensed matter, catalysis, and quantum chemistry.
+- **Autonomy (`Auto`): 3.5** — Variational energy provides an exact, parameter-free objective.
+- **Tractability (`Tract`): 4** — Rapidly advancing from 2020 to *Science* 2024.
+- **Verifiability (`Verif`): 4.5** — Upper-bound variational principle guarantees rigorous benchmarking.
 - **Safety / Alignment Impact:** Positive (clean energy, batteries, quantum tech).
 
 #### 9. Cross-Links
@@ -578,13 +590,14 @@ Quantum many-body physics provides the variational principle, Pauli antisymmetry
 
 - **Discipline:** Physics × Materials Science
 - **Subfield:** Computational Materials Science & Geometric Deep Learning
-- **Problem Category:** Modeling / Foundation Models
+- **Problem Category:** Research opportunity
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Rapidly Scaling Foundation Models (NeurIPS 2022–2025)
-- **AI Relevance:** Critical (Core simulation engine for autonomous materials discovery)
-- **Evidence Quality:** High (Peer-reviewed NeurIPS 2022; *Nature* / *npj* 2023–2025)
-- **Timeline Outlook:** 2025–2028
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** CRITICAL
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2028
 - **Priority Score:** 4.23 / 5.00 *(Cap: 4, Comp: 4.5, Energy: 4, Sci: 5, Auto: 4, Tract: 4.5, Verif: 3.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Modeling / Foundation Models | Research Maturity: Rapidly Scaling Foundation Models (NeurIPS 2022–2025) | AI Relevance: Critical (Core simulation engine for autonomous materials discovery) | Evidence Quality: High (Peer-reviewed NeurIPS 2022; *Nature* / *npj* 2023–2025)
 
 #### 1. Core Problem Statement
 How to build universal machine learning interatomic potentials (uMLIPs) that maintain quantum-mechanical accuracy not only on near-equilibrium bulk crystals, but also across out-of-distribution regimes—including surfaces, grain boundaries, point defects, chemical reactions, extreme pressures, and long-range electrostatics—across the entire periodic table.
@@ -593,7 +606,7 @@ How to build universal machine learning interatomic potentials (uMLIPs) that mai
 Condensed matter physics and quantum chemistry define $E(3)$ Euclidean symmetries, many-body cluster expansions, and DFT/beyond-DFT potential energy surfaces, while computer science supplies higher-order equivariant message-passing neural networks and large-scale multi-task pre-training.
 
 #### 3. Current State of Knowledge & Verified Literature
-- **MACE** (Batatia et al., NeurIPS 2022, *"MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields"*) introduced 4-body higher-order equivariant messages via atomic cluster expansion, achieving chemical accuracy in just 2 layers with high GPU parallelizability.
+- **MACE** (Batatia et al., NeurIPS 2022, *[MACE: Higher Order Equivariant Message Passing Neural Networks for Fast and Accurate Force Fields](https://scholar.google.com/scholar?q=MACE%3A%20Higher%20Order%20Equivariant%20Message%20Passing%20Neural%20Networks%20for%20Fast%20and%20Accurate%20Force%20Fields)*) introduced 4-body higher-order equivariant messages via atomic cluster expansion, achieving chemical accuracy in just 2 layers with high GPU parallelizability.
 - **Universal MLIPs (2023–2025):** Models such as MACE-MP-0, CHGNet, and M3GNet trained on multi-element DFT datasets (e.g., Materials Project *MPtrj*) enabled cross-periodic-table molecular dynamics, though 2024–2025 stress tests revealed systematic accuracy gaps on surfaces, random alloys, defects, nanoporous MOFs, and extreme pressures.
 
 #### 4. Key Technical & Theoretical Bottlenecks
@@ -616,14 +629,14 @@ Condensed matter physics and quantum chemistry define $E(3)$ Euclidean symmetrie
 - **2027:** Universal MLIP achieving <20 meV/atom error across surfaces, point defects, and solid-electrolyte interfaces without task-specific retraining.
 - **2029:** Routine nanosecond-scale, million-atom reactive MD simulations at chemical accuracy.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Enables large-scale dynamical simulation of real-world materials.
-- **Compute Efficiency (`Comp`): 9** — $10^4\times$+ speedup over ab initio MD.
-- **Energy Efficiency (`Energy`): 8** — Slashes HPC compute for materials R&D.
-- **Scientific Acceleration (`Sci`): 10** — Backbone of modern computational materials science.
-- **Autonomy (`Auto`): 8** — Essential evaluator inside autonomous discovery loops.
-- **Tractability (`Tract`): 9** — Mature architectures (MACE) already deployed; clear path to long-range fixes.
-- **Verifiability (`Verif`): 7** — Benchmarkable against DFT/experiment, though OOD uncertainty needs calibration.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Enables large-scale dynamical simulation of real-world materials.
+- **Compute Efficiency (`Comp`): 4.5** — $10^4\times$+ speedup over ab initio MD.
+- **Energy Efficiency (`Energy`): 4** — Slashes HPC compute for materials R&D.
+- **Scientific Acceleration (`Sci`): 5** — Backbone of modern computational materials science.
+- **Autonomy (`Auto`): 4** — Essential evaluator inside autonomous discovery loops.
+- **Tractability (`Tract`): 4.5** — Mature architectures (MACE) already deployed; clear path to long-range fixes.
+- **Verifiability (`Verif`): 3.5** — Benchmarkable against DFT/experiment, though OOD uncertainty needs calibration.
 - **Safety / Alignment Impact:** Positive (accelerates clean energy and sustainable materials).
 
 #### 9. Cross-Links
@@ -635,13 +648,14 @@ Condensed matter physics and quantum chemistry define $E(3)$ Euclidean symmetrie
 
 - **Discipline:** Physics × Materials Science
 - **Subfield:** Quantum Information Science & Defect Informatics
-- **Problem Category:** Materials Discovery / Quantum Hardware
+- **Problem Category:** Research opportunity
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** High-Throughput Screening & Early ML Surrogates (2022–2024)
-- **AI Relevance:** High (Accelerates scalable solid-state quantum networking and sensing)
-- **Evidence Quality:** High (Peer-reviewed *Nature Communications* 2022; *npj Computational Materials* / arXiv 2022–2024)
-- **Timeline Outlook:** 2026–2032
+- **Research Maturity:** EMERGING
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2032
 - **Priority Score:** 3.70 / 5.00 *(Cap: 3.5, Comp: 3.5, Energy: 3.5, Sci: 4.5, Auto: 3.5, Tract: 4, Verif: 3.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Materials Discovery / Quantum Hardware | Research Maturity: High-Throughput Screening & Early ML Surrogates (2022–2024) | AI Relevance: High (Accelerates scalable solid-state quantum networking and sensing) | Evidence Quality: High (Peer-reviewed *Nature Communications* 2022; *npj Computational Materials* / arXiv 2022–2024)
 
 #### 1. Core Problem Statement
 How to combine first-principles quantum defect databases with machine-learning interatomic potentials and electron–phonon coupling surrogates to discover and synthesize solid-state spin-defect qubits (particularly in 2D transition metal dichalcogenides and wide-bandgap hosts) that simultaneously exhibit long spin coherence times ($T_2$), high optical contrast, and native telecom-wavelength emission.
@@ -672,14 +686,14 @@ Quantum optics and solid-state physics govern zero-field splitting, spin-orbit c
 - **2028:** Experimental realization of an AI-predicted non-diamond/non-SiC telecom-band spin qubit with $T_2 > 1\text{ ms}$ at elevated temperatures.
 - **2031:** Automated closed-loop defect implantation and ML-calibrated readout array.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 7** — Advances quantum hardware and sensing capabilities.
-- **Compute Efficiency (`Comp`): 7** — MLIPs slash vibrational and electron-phonon screening cost.
-- **Energy Efficiency (`Energy`): 7** — Potential room-temperature quantum operation reduces cryogenics.
-- **Scientific Acceleration (`Sci`): 9** — Transforms quantum defect engineering into a data-driven discipline.
-- **Autonomy (`Auto`): 7** — Automated screening and experimental spin tuning.
-- **Tractability (`Tract`): 8** — Large defect databases and MLIPs already operational.
-- **Verifiability (`Verif`): 7** — Experimental $T_2$ and photoluminescence spectra provide clear validation.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 3.5** — Advances quantum hardware and sensing capabilities.
+- **Compute Efficiency (`Comp`): 3.5** — MLIPs slash vibrational and electron-phonon screening cost.
+- **Energy Efficiency (`Energy`): 3.5** — Potential room-temperature quantum operation reduces cryogenics.
+- **Scientific Acceleration (`Sci`): 4.5** — Transforms quantum defect engineering into a data-driven discipline.
+- **Autonomy (`Auto`): 3.5** — Automated screening and experimental spin tuning.
+- **Tractability (`Tract`): 4** — Large defect databases and MLIPs already operational.
+- **Verifiability (`Verif`): 3.5** — Experimental $T_2$ and photoluminescence spectra provide clear validation.
 - **Safety / Alignment Impact:** Neutral/positive (quantum sensing and secure communications).
 
 #### 9. Cross-Links
@@ -691,13 +705,14 @@ Quantum optics and solid-state physics govern zero-field splitting, spin-orbit c
 
 - **Discipline:** Physics × Materials Science
 - **Subfield:** Phonon Transport & AI Hardware Thermal Management
-- **Problem Category:** Materials / Hardware Bottleneck
+- **Problem Category:** Engineering bottleneck
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Experimental BAs Synthesis + ML Potential Modeling (2022–2024)
-- **AI Relevance:** High (Directly addresses the thermal dissipation wall of dense AI GPUs and 3D chips)
-- **Evidence Quality:** High (Peer-reviewed *Physical Review* / *Nature* / *Science* ecosystem 2022–2024)
-- **Timeline Outlook:** 2026–2030
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2030
 - **Priority Score:** 3.90 / 5.00 *(Cap: 3.5, Comp: 4, Energy: 4.5, Sci: 4, Auto: 3.5, Tract: 4, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Materials / Hardware Bottleneck | Research Maturity: Experimental BAs Synthesis + ML Potential Modeling (2022–2024) | AI Relevance: High (Directly addresses the thermal dissipation wall of dense AI GPUs and 3D chips) | Evidence Quality: High (Peer-reviewed *Physical Review* / *Nature* / *Science* ecosystem 2022–2024)
 
 #### 1. Core Problem Statement
 How to use machine learning interatomic potentials (such as Moment Tensor Potentials and Neuroevolution Potentials) to model 3-phonon and 4-phonon anharmonic scattering, native point defects, and biaxial strain in ultra-high thermal conductivity semiconductors like boron arsenide (BAs, $\kappa > 1,300\text{–}2,100\text{ W/m}\cdot\text{K}$), and translate these insights into scalable, defect-free wafer growth and thermal interface materials (TIMs) for high-power AI chips.
@@ -727,14 +742,14 @@ Solid-state phonon physics governs higher-order anharmonicity and Boltzmann tran
 - **2027:** ML-guided synthesis achieving wafer-scale (>50 mm) or composite BAs heat spreaders with >30% hotspot reduction on AI accelerator test vehicles.
 - **2030:** Commercial adoption of AI-designed ultra-high-$\kappa$ TIMs/substrates in datacenter GPU packaging.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 7** — Enables higher sustained TDP and denser 3D chiplet packaging.
-- **Compute Efficiency (`Comp`): 8** — Prevents thermal throttling at peak utilization.
-- **Energy Efficiency (`Energy`): 9** — Slashes active cooling power in AI datacenters.
-- **Scientific Acceleration (`Sci`): 8** — Advances 4-phonon transport physics and defect engineering.
-- **Autonomy (`Auto`): 7** — ML potentials automate anharmonic screening.
-- **Tractability (`Tract`): 8** — Experimental BAs + s-BAs TIMs already demonstrated.
-- **Verifiability (`Verif`): 8** — Time-domain thermoreflectance (TDTR) directly measures $\kappa$ and interface resistance.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 3.5** — Enables higher sustained TDP and denser 3D chiplet packaging.
+- **Compute Efficiency (`Comp`): 4** — Prevents thermal throttling at peak utilization.
+- **Energy Efficiency (`Energy`): 4.5** — Slashes active cooling power in AI datacenters.
+- **Scientific Acceleration (`Sci`): 4** — Advances 4-phonon transport physics and defect engineering.
+- **Autonomy (`Auto`): 3.5** — ML potentials automate anharmonic screening.
+- **Tractability (`Tract`): 4** — Experimental BAs + s-BAs TIMs already demonstrated.
+- **Verifiability (`Verif`): 4** — Time-domain thermoreflectance (TDTR) directly measures $\kappa$ and interface resistance.
 - **Safety / Alignment Impact:** Positive (datacenter energy reduction).
 
 #### 9. Cross-Links
@@ -746,13 +761,14 @@ Solid-state phonon physics governs higher-order anharmonicity and Boltzmann tran
 
 - **Discipline:** Neuroscience × Mathematics / Computer Science
 - **Subfield:** Biologically Plausible Credit Assignment & Energy-Based Learning
-- **Problem Category:** Algorithmic / Theoretical Neuroscience
+- **Problem Category:** Algorithmic limitation
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Theoretical Unification & Small-Scale CNN/RNN Parity (NeurIPS 2022–2024)
-- **AI Relevance:** Critical (Unlocks local on-chip training without global weight transport or backward memory buffers)
-- **Evidence Quality:** High (Peer-reviewed *Nature Reviews Neuroscience* 2020; NeurIPS/ICLR 2022–2024)
-- **Timeline Outlook:** 2026–2031
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** CRITICAL
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2031
 - **Priority Score:** 4.03 / 5.00 *(Cap: 4, Comp: 4, Energy: 4.5, Sci: 4, Auto: 4, Tract: 3.5, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Algorithmic / Theoretical Neuroscience | Research Maturity: Theoretical Unification & Small-Scale CNN/RNN Parity (NeurIPS 2022–2024) | AI Relevance: Critical (Unlocks local on-chip training without global weight transport or backward memory buffers) | Evidence Quality: High (Peer-reviewed *Nature Reviews Neuroscience* 2020; NeurIPS/ICLR 2022–2024)
 
 #### 1. Core Problem Statement
 How to eliminate the depth degradation and error-imbalance bottlenecks that cause strictly local, biologically plausible learning rules—such as Predictive Coding (PC), Equilibrium Propagation (EP), and Forward-Forward (FF)—to underperform standard end-to-end backpropagation on deep (>7 layers), large-scale transformer and vision architectures.
@@ -784,14 +800,14 @@ Systems neuroscience identifies biological constraints (no symmetric weight tran
 - **2027:** Strictly local learning rule matching standard backpropagation within 1% accuracy on ImageNet-1k ResNet-50 or 100M-parameter language models.
 - **2030:** Demonstration of large-scale on-chip local training on non-von-Neumann neuromorphic/analog hardware.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Enables continual, local, and test-time-relaxation learning.
-- **Compute Efficiency (`Comp`): 8** — Removes backward activation storage (memory wall), though iterative relaxation adds steps on digital hardware.
-- **Energy Efficiency (`Energy`): 9** — Unlocks ultra-low-power analog/neuromorphic training.
-- **Scientific Acceleration (`Sci`): 8** — Bridges computational neuroscience and deep learning theory.
-- **Autonomy (`Auto`): 8** — Supports autonomous lifelong on-device learning.
-- **Tractability (`Tract`): 7** — Depth scaling beyond 7 layers remains a hard theoretical challenge.
-- **Verifiability (`Verif`): 8** — Directly measurable against backprop on standard benchmarks.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Enables continual, local, and test-time-relaxation learning.
+- **Compute Efficiency (`Comp`): 4** — Removes backward activation storage (memory wall), though iterative relaxation adds steps on digital hardware.
+- **Energy Efficiency (`Energy`): 4.5** — Unlocks ultra-low-power analog/neuromorphic training.
+- **Scientific Acceleration (`Sci`): 4** — Bridges computational neuroscience and deep learning theory.
+- **Autonomy (`Auto`): 4** — Supports autonomous lifelong on-device learning.
+- **Tractability (`Tract`): 3.5** — Depth scaling beyond 7 layers remains a hard theoretical challenge.
+- **Verifiability (`Verif`): 4** — Directly measurable against backprop on standard benchmarks.
 - **Safety / Alignment Impact:** Neutral/positive.
 
 #### 9. Cross-Links
@@ -803,13 +819,14 @@ Systems neuroscience identifies biological constraints (no symmetric weight tran
 
 - **Discipline:** Neuroscience × Mathematics / Computer Science
 - **Subfield:** Dendritic Computation & Spiking Neural Networks
-- **Problem Category:** Algorithmic / Neuro-Inspired Architecture
+- **Problem Category:** Algorithmic limitation
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Peer-Reviewed Mechanistic Proof (*Nature Neuroscience* 2021)
-- **AI Relevance:** High (Provides a biophysically grounded multi-compartment spiking alternative to scalar point-neuron SNNs)
-- **Evidence Quality:** High (Peer-reviewed *Nature Neuroscience*, 2021)
-- **Timeline Outlook:** 2026–2032
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2032
 - **Priority Score:** 3.93 / 5.00 *(Cap: 3.5, Comp: 4, Energy: 4.5, Sci: 4.5, Auto: 3.5, Tract: 3.5, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Algorithmic / Neuro-Inspired Architecture | Research Maturity: Peer-Reviewed Mechanistic Proof (*Nature Neuroscience* 2021) | AI Relevance: High (Provides a biophysically grounded multi-compartment spiking alternative to scalar point-neuron SNNs) | Evidence Quality: High (Peer-reviewed *Nature Neuroscience*, 2021)
 
 #### 1. Core Problem Statement
 How to translate multi-compartmental dendritic computation—where apical dendritic bursts multiplex top-down feedback error signals with bottom-up sensory spikes to coordinate local synaptic plasticity—into scalable, event-driven spiking neural network (SNN) architectures and neuromorphic silicon that solve deep hierarchical tasks without global surrogate-gradient backpropagation.
@@ -818,7 +835,7 @@ How to translate multi-compartmental dendritic computation—where apical dendri
 Cellular and systems neuroscience provide the biophysics of pyramidal neurons, apical dendrites, and short-term synaptic depression/facilitation, while mathematics and computer science supply hierarchical credit-assignment theory and event-driven SNN compilers.
 
 #### 3. Current State of Knowledge & Verified Literature
-- **Burst-Dependent Synaptic Plasticity** (Payeur, Guerguiev, Zenke, Richards & Naud, *Nature Neuroscience*, 2021, *"Burst-dependent synaptic plasticity can coordinate learning in hierarchical circuits"*) showed that high-frequency spike bursts mediated by apical dendrites act as a multiplexed feedback channel dictating the sign and magnitude of local synaptic updates, enabling deep spiking networks to learn hierarchical tasks without weight transport.
+- **Burst-Dependent Synaptic Plasticity** (Payeur, Guerguiev, Zenke, Richards & Naud, *Nature Neuroscience*, 2021, *[Burst-dependent synaptic plasticity can coordinate learning in hierarchical circuits](https://scholar.google.com/scholar?q=Burst-dependent%20synaptic%20plasticity%20can%20coordinate%20learning%20in%20hierarchical%20circuits)*) showed that high-frequency spike bursts mediated by apical dendrites act as a multiplexed feedback channel dictating the sign and magnitude of local synaptic updates, enabling deep spiking networks to learn hierarchical tasks without weight transport.
 
 #### 4. Key Technical & Theoretical Bottlenecks
 - **Temporal multiplexing bandwidth:** Separating feedforward event rates from feedback burst probabilities without saturating firing rates in deep hierarchies.
@@ -838,14 +855,14 @@ Cellular and systems neuroscience provide the biophysics of pyramidal neurons, a
 - **2028:** Multi-compartmental burst-plasticity SNN matching surrogate-gradient SNNs on DVS-Gesture/neuromorphic audio-vision benchmarks at >5× lower spike energy.
 - **2031:** Hardware demonstration of a 2-compartment dendritic neuromorphic chip executing online hierarchical learning.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 7** — Enhances temporal and hierarchical spiking computation.
-- **Compute Efficiency (`Comp`): 8** — Sparse event-driven updates avoid dense clock-driven MACs.
-- **Energy Efficiency (`Energy`): 9** — Ultra-low-power spike communication.
-- **Scientific Acceleration (`Sci`): 9** — Directly tests biophysical theories of cortical learning.
-- **Autonomy (`Auto`): 7** — Enables continuous online edge adaptation.
-- **Tractability (`Tract`): 7** — Requires both algorithmic scaling and custom multi-compartment silicon.
-- **Verifiability (`Verif`): 8** — Benchmarkable on event-based datasets and energy-per-inference metrics.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 3.5** — Enhances temporal and hierarchical spiking computation.
+- **Compute Efficiency (`Comp`): 4** — Sparse event-driven updates avoid dense clock-driven MACs.
+- **Energy Efficiency (`Energy`): 4.5** — Ultra-low-power spike communication.
+- **Scientific Acceleration (`Sci`): 4.5** — Directly tests biophysical theories of cortical learning.
+- **Autonomy (`Auto`): 3.5** — Enables continuous online edge adaptation.
+- **Tractability (`Tract`): 3.5** — Requires both algorithmic scaling and custom multi-compartment silicon.
+- **Verifiability (`Verif`): 4** — Benchmarkable on event-based datasets and energy-per-inference metrics.
 - **Safety / Alignment Impact:** Neutral/positive.
 
 #### 9. Cross-Links
@@ -857,13 +874,14 @@ Cellular and systems neuroscience provide the biophysics of pyramidal neurons, a
 
 - **Discipline:** Neuroscience × Mathematics / Computer Science
 - **Subfield:** Neuromorphic Engineering & Memristive In-Memory Computing
-- **Problem Category:** Hardware / Algorithmic Co-Design
+- **Problem Category:** Research opportunity
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Device Demonstrations & Small-Array Co-Design (2023–2025)
-- **AI Relevance:** High (Addresses extreme edge-AI energy efficiency and sensor-processor integration)
-- **Evidence Quality:** High (Peer-reviewed *Nature* / *MEMRISYS* / IEEE literature 2023–2025)
-- **Timeline Outlook:** 2026–2031
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2031
 - **Priority Score:** 3.98 / 5.00 *(Cap: 3.5, Comp: 4, Energy: 5, Sci: 3.5, Auto: 4, Tract: 4, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Hardware / Algorithmic Co-Design | Research Maturity: Device Demonstrations & Small-Array Co-Design (2023–2025) | AI Relevance: High (Addresses extreme edge-AI energy efficiency and sensor-processor integration) | Evidence Quality: High (Peer-reviewed *Nature* / *MEMRISYS* / IEEE literature 2023–2025)
 
 #### 1. Core Problem Statement
 How to co-design temporal-coding spiking neural network algorithms directly with the intrinsic physics of volatile threshold-switching memristors (such as $\text{NbO}_x$ or $\text{VO}_2$) and non-volatile RRAM/PCM synaptic crossbars—turning device-to-device variability, asymmetric conductance updates, conductance drift, and stochastic switching from accuracy-degrading bugs into computational assets.
@@ -893,14 +911,14 @@ Materials physics and solid-state ionics govern filamentary/phase-change switchi
 - **2027:** Monolithic CMOS + TSM/RRAM neuromorphic chip demonstrating end-to-end event-vision/tactile control at <1 mW with <2% accuracy loss under hardware variability.
 - **2030:** Commercial ultra-low-power memristive SNN co-processors for robotics and IoT edge inference.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 7** — Unlocks real-time, milliwatt-scale embodied perception.
-- **Compute Efficiency (`Comp`): 8** — In-memory compute eliminates memory-wall latency.
-- **Energy Efficiency (`Energy`): 10** — Orders-of-magnitude lower energy than digital edge GPUs.
-- **Scientific Acceleration (`Sci`): 7** — Advances ionic/electronic device physics and temporal coding.
-- **Autonomy (`Auto`): 8** — Enables autonomous, untethered edge agents.
-- **Tractability (`Tract`): 8** — TSMs and RRAM crossbars already demonstrated in foundries.
-- **Verifiability (`Verif`): 8** — Directly measurable accuracy, endurance, and energy/inference.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 3.5** — Unlocks real-time, milliwatt-scale embodied perception.
+- **Compute Efficiency (`Comp`): 4** — In-memory compute eliminates memory-wall latency.
+- **Energy Efficiency (`Energy`): 5** — Orders-of-magnitude lower energy than digital edge GPUs.
+- **Scientific Acceleration (`Sci`): 3.5** — Advances ionic/electronic device physics and temporal coding.
+- **Autonomy (`Auto`): 4** — Enables autonomous, untethered edge agents.
+- **Tractability (`Tract`): 4** — TSMs and RRAM crossbars already demonstrated in foundries.
+- **Verifiability (`Verif`): 4** — Directly measurable accuracy, endurance, and energy/inference.
 - **Safety / Alignment Impact:** Neutral/positive.
 
 #### 9. Cross-Links
@@ -912,13 +930,14 @@ Materials physics and solid-state ionics govern filamentary/phase-change switchi
 
 - **Discipline:** Neuroscience × Mathematics / Computer Science
 - **Subfield:** Theoretical Neurobiology, Variational Inference & Autonomous Agents
-- **Problem Category:** Theoretical / Algorithmic
+- **Problem Category:** Algorithmic limitation
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Conceptual Unification & Early Deep-RL Scaling (2022–2024)
-- **AI Relevance:** High (Provides principled intrinsic motivation, exploration, and homeostatic planning for world models)
-- **Evidence Quality:** Medium-High (Peer-reviewed *Nature Reviews Neuroscience* 2010; arXiv/workshops 2022–2024)
-- **Timeline Outlook:** 2026–2031
+- **Research Maturity:** EMERGING
+- **AI Relevance:** HIGH
+- **Evidence Quality:** MEDIUM
+- **Timeline Outlook:** 2027–2031
 - **Priority Score:** 3.83 / 5.00 *(Cap: 4, Comp: 3.5, Energy: 3.5, Sci: 4, Auto: 4.5, Tract: 3.5, Verif: 3.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Theoretical / Algorithmic | Research Maturity: Conceptual Unification & Early Deep-RL Scaling (2022–2024) | AI Relevance: High (Provides principled intrinsic motivation, exploration, and homeostatic planning for world models) | Evidence Quality: Medium-High (Peer-reviewed *Nature Reviews Neuroscience* 2010; arXiv/workshops 2022–2024)
 
 #### 1. Core Problem Statement
 How to scale Friston's Free Energy Principle (FEP) and Active Inference—where perception and action are unified as minimizing Expected Free Energy (EFE) over a generative world model—to high-dimensional, continuous-control and open-ended reasoning tasks at parity with or exceeding modern deep reinforcement learning, while resolving the computational intractability of exact EFE planning trees.
@@ -928,7 +947,7 @@ Theoretical neuroscience supplies the Free Energy Principle and homeostatic Mark
 
 #### 3. Current State of Knowledge & Verified Literature
 - **Free Energy Principle** (Friston, *Nature Reviews Neuroscience*, 2010) framed brain perception and action under variational free-energy minimization.
-- **Deep Learning & Active Inference (2022–2024):** Works such as *"The Free Energy Principle for Perception and Action: A Deep Learning Perspective"* (Mazzaglia et al., 2022) parameterized generative models with deep networks for amortized planning, while 2023–2024 analyses highlighted structural parallels with Yann LeCun's **JEPA** (latent-space prediction) and **GFlowNets** (reward-proportional policy sampling).
+- **Deep Learning & Active Inference (2022–2024):** Works such as *[The Free Energy Principle for Perception and Action: A Deep Learning Perspective](https://scholar.google.com/scholar?q=The%20Free%20Energy%20Principle%20for%20Perception%20and%20Action%3A%20A%20Deep%20Learning%20Perspective)* (Mazzaglia et al., 2022) parameterized generative models with deep networks for amortized planning, while 2023–2024 analyses highlighted structural parallels with Yann LeCun's **JEPA** (latent-space prediction) and **GFlowNets** (reward-proportional policy sampling).
 
 #### 4. Key Technical & Theoretical Bottlenecks
 - **Planning horizon blowup:** Evaluating Expected Free Energy across long action trajectories requires intractable recursive rollouts unless heavily amortized.
@@ -948,14 +967,14 @@ Theoretical neuroscience supplies the Free Energy Principle and homeostatic Mark
 - **2027:** Amortized Deep Active Inference world model outperforming DreamerV3/PPO on sample efficiency across sparse-reward continuous-control and adaptive-experimentation benchmarks.
 - **2030:** Deployment of EFE-driven intrinsic-curiosity modules in autonomous scientific discovery agents.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Principled unification of world modeling, exploration, and planning.
-- **Compute Efficiency (`Comp`): 7** — Amortized inference cuts planning cost, though ensemble epistemic estimates add overhead.
-- **Energy Efficiency (`Energy`): 7** — Higher sample efficiency reduces environment interaction/training steps.
-- **Scientific Acceleration (`Sci`): 8** — Directly connects to Bayesian experimental design (`RM-024`).
-- **Autonomy (`Auto`): 9** — Intrinsic epistemic drive enables self-directed learning.
-- **Tractability (`Tract`): 7** — Mathematically rich, but empirical scaling lags behind standard RL.
-- **Verifiability (`Verif`): 7** — Benchmarkable on RL/control suites, though theoretical claims can be overly broad.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Principled unification of world modeling, exploration, and planning.
+- **Compute Efficiency (`Comp`): 3.5** — Amortized inference cuts planning cost, though ensemble epistemic estimates add overhead.
+- **Energy Efficiency (`Energy`): 3.5** — Higher sample efficiency reduces environment interaction/training steps.
+- **Scientific Acceleration (`Sci`): 4** — Directly connects to Bayesian experimental design (`RM-024`).
+- **Autonomy (`Auto`): 4.5** — Intrinsic epistemic drive enables self-directed learning.
+- **Tractability (`Tract`): 3.5** — Mathematically rich, but empirical scaling lags behind standard RL.
+- **Verifiability (`Verif`): 3.5** — Benchmarkable on RL/control suites, though theoretical claims can be overly broad.
 - **Safety / Alignment Impact:** Positive (homeostatic bounds and explicit uncertainty awareness).
 
 #### 9. Cross-Links
@@ -967,13 +986,14 @@ Theoretical neuroscience supplies the Free Energy Principle and homeostatic Mark
 
 - **Discipline:** Materials Science × AI
 - **Subfield:** Autonomous Solid-State Synthesis & Crystal Informatics
-- **Problem Category:** Experimental Automation / Discovery
+- **Problem Category:** Research opportunity
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Landmark *Nature* 2023 Demonstrations Under Active Scrutiny
-- **AI Relevance:** Critical (Closes the sim-to-real bottleneck for AI-discovered hardware, battery, and quantum materials)
-- **Evidence Quality:** High (Peer-reviewed *Nature*, Nov/Dec 2023, plus 2024–2026 community re-evaluations)
-- **Timeline Outlook:** 2025–2029
+- **Research Maturity:** ESTABLISHED
+- **AI Relevance:** CRITICAL
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2029
 - **Priority Score:** 4.13 / 5.00 *(Cap: 4, Comp: 3.5, Energy: 3.5, Sci: 5, Auto: 4.5, Tract: 4, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Experimental Automation / Discovery | Research Maturity: Landmark *Nature* 2023 Demonstrations Under Active Scrutiny | AI Relevance: Critical (Closes the sim-to-real bottleneck for AI-discovered hardware, battery, and quantum materials) | Evidence Quality: High (Peer-reviewed *Nature*, Nov/Dec 2023, plus 2024–2026 community re-evaluations)
 
 #### 1. Core Problem Statement
 How to close the massive gap between computational thermodynamic stability predictions (millions of hypothetical convex-hull crystals) and physical, kinetic synthesizability, phase purity, and functional utility in autonomous robotic laboratories—while eliminating automated X-ray diffraction (XRD) misidentification and literature-recipe bias.
@@ -1005,14 +1025,14 @@ Solid-state chemistry and materials characterization govern reaction kinetics, p
 - **2027:** Self-driving lab achieving >80% verified phase-pure synthesis rate with <5% automated characterization error, validated by independent human-expert Rietveld/TEM audits.
 - **2029:** First commercially deployed functional material (e.g., solid electrolyte or catalyst) discovered and synthesized end-to-end by a closed-loop AI lab.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Grounds AI materials predictions in physical reality.
-- **Compute Efficiency (`Comp`): 7** — Active learning minimizes wasted physical synthesis runs.
-- **Energy Efficiency (`Energy`): 7** — Enables discovery of energy-storage and low-loss hardware materials.
-- **Scientific Acceleration (`Sci`): 10** — Compresses decades-long materials discovery cycles.
-- **Autonomy (`Auto`): 9** — End-to-end robotic planning, execution, and characterization.
-- **Tractability (`Tract`): 8** — A-Lab and cloud labs already operational; refinement of characterization is underway.
-- **Verifiability (`Verif`): 9** — Physical crystals can be independently characterized and audited.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Grounds AI materials predictions in physical reality.
+- **Compute Efficiency (`Comp`): 3.5** — Active learning minimizes wasted physical synthesis runs.
+- **Energy Efficiency (`Energy`): 3.5** — Enables discovery of energy-storage and low-loss hardware materials.
+- **Scientific Acceleration (`Sci`): 5** — Compresses decades-long materials discovery cycles.
+- **Autonomy (`Auto`): 4.5** — End-to-end robotic planning, execution, and characterization.
+- **Tractability (`Tract`): 4** — A-Lab and cloud labs already operational; refinement of characterization is underway.
+- **Verifiability (`Verif`): 4.5** — Physical crystals can be independently characterized and audited.
 - **Safety / Alignment Impact:** Positive (clean energy, batteries; requires chemical safety guardrails).
 
 #### 9. Cross-Links
@@ -1024,13 +1044,14 @@ Solid-state chemistry and materials characterization govern reaction kinetics, p
 
 - **Discipline:** Materials Science × AI
 - **Subfield:** Generative Crystal Design & Inverse Materials Engineering
-- **Problem Category:** Algorithmic / Discovery
+- **Problem Category:** Algorithmic limitation
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Peer-Reviewed Breakthrough (*Nature* 2025)
-- **AI Relevance:** High (Replaces brute-force screening with property-conditioned inverse generation)
-- **Evidence Quality:** High (Peer-reviewed *Nature*, March 2025; open-source `microsoft/mattergen`)
-- **Timeline Outlook:** 2025–2029
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2029
 - **Priority Score:** 4.15 / 5.00 *(Cap: 4, Comp: 4, Energy: 4, Sci: 5, Auto: 4, Tract: 4, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Algorithmic / Discovery | Research Maturity: Peer-Reviewed Breakthrough (*Nature* 2025) | AI Relevance: High (Replaces brute-force screening with property-conditioned inverse generation) | Evidence Quality: High (Peer-reviewed *Nature*, March 2025; open-source `microsoft/mattergen`)
 
 #### 1. Core Problem Statement
 How to extend joint equivariant diffusion models for inorganic crystal generation—which simultaneously denoise atom types, 3D coordinates, and periodic lattice vectors—to reliably perform multi-objective inverse design under complex, competing physical constraints (e.g., simultaneous ionic conductivity, electrochemical stability window, and mechanical modulus for solid electrolytes, or Cooper-pairing electronic structures for superconductors).
@@ -1061,14 +1082,14 @@ Crystallography and solid-state physics define space-group symmetries, periodic 
 - **2027:** Inverse-designed solid-state electrolyte or magnetic material generated by equivariant diffusion, verified via uMLIP/DFT and physically synthesized in a robotic lab.
 - **2029:** Multi-objective diffusion achieving >50% hit rate on 3+ simultaneous electronic/mechanical/synthesizability constraints.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Enables goal-directed inverse physical design.
-- **Compute Efficiency (`Comp`): 8** — Avoids brute-force DFT screening of millions of candidates.
-- **Energy Efficiency (`Energy`): 8** — Directly targets battery, solar, and low-power hardware materials.
-- **Scientific Acceleration (`Sci`): 10** — Paradigm shift from screening to inverse generation.
-- **Autonomy (`Auto`): 8** — Plugs directly into autonomous lab pipelines.
-- **Tractability (`Tract`): 8** — Open-source MatterGen already validated in *Nature* 2025.
-- **Verifiability (`Verif`): 8** — Generated structures are directly testable via DFT and XRD synthesis.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Enables goal-directed inverse physical design.
+- **Compute Efficiency (`Comp`): 4** — Avoids brute-force DFT screening of millions of candidates.
+- **Energy Efficiency (`Energy`): 4** — Directly targets battery, solar, and low-power hardware materials.
+- **Scientific Acceleration (`Sci`): 5** — Paradigm shift from screening to inverse generation.
+- **Autonomy (`Auto`): 4** — Plugs directly into autonomous lab pipelines.
+- **Tractability (`Tract`): 4** — Open-source MatterGen already validated in *Nature* 2025.
+- **Verifiability (`Verif`): 4** — Generated structures are directly testable via DFT and XRD synthesis.
 - **Safety / Alignment Impact:** Positive (clean energy & sustainable materials).
 
 #### 9. Cross-Links
@@ -1080,13 +1101,14 @@ Crystallography and solid-state physics define space-group symmetries, periodic 
 
 - **Discipline:** Materials Science × AI
 - **Subfield:** Monolithic 3D Nanoelectronics & Post-Silicon AI Architecture
-- **Problem Category:** Hardware / Materials Engineering
+- **Problem Category:** Engineering bottleneck
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Foundry-Compatible Prototypes (*Nature Materials* 2023, IEDM 2024–2025)
-- **AI Relevance:** Critical (Breaks the von Neumann memory wall via dense vertical logic-memory interleaving)
-- **Evidence Quality:** High (Peer-reviewed *Nature Materials* 2023; MIT/Stanford/CMU/UPenn IEDM & SkyWater foundry demos 2024–2025)
-- **Timeline Outlook:** 2026–2031
+- **Research Maturity:** EMERGING
+- **AI Relevance:** CRITICAL
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2031
 - **Priority Score:** 4.20 / 5.00 *(Cap: 4, Comp: 5, Energy: 5, Sci: 3.5, Auto: 3.5, Tract: 4, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Hardware / Materials Engineering | Research Maturity: Foundry-Compatible Prototypes (*Nature Materials* 2023, IEDM 2024–2025) | AI Relevance: Critical (Breaks the von Neumann memory wall via dense vertical logic-memory interleaving) | Evidence Quality: High (Peer-reviewed *Nature Materials* 2023; MIT/Stanford/CMU/UPenn IEDM & SkyWater foundry demos 2024–2025)
 
 #### 1. Core Problem Statement
 How to scale low-temperature Back-End-Of-Line (BEOL) monolithic 3D (M3D) integration of carbon nanotube field-effect transistors (CNFETs), 2D transition metal dichalcogenides, and resistive RAM (RRAM/memristor) arrays in commercial 200mm/300mm CMOS foundries—achieving high wafer yield, low variability, and thermal dissipation across 6+ vertically interleaved logic-and-memory layers to deliver up to 1,000× energy-delay product gains for AI workloads.
@@ -1117,14 +1139,14 @@ Nanomaterials science and semiconductor process engineering govern lift-off-free
 - **2027:** 200mm/300mm foundry-fabricated M3D CNFET+RRAM AI accelerator executing transformer/CNN inference at >10× better energy-delay product than iso-node 2D CMOS.
 - **2030:** Commercial edge or datacenter AI co-processor shipping with monolithic 3D BEOL logic-memory interleaving.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Enables much larger models within fixed area/memory-bandwidth envelopes.
-- **Compute Efficiency (`Comp`): 10** — Nanoscale vertical ILVs crush memory-wall latency.
-- **Energy Efficiency (`Energy`): 10** — Eliminates expensive off-chip DRAM/HBM data movement.
-- **Scientific Acceleration (`Sci`): 7** — Advances low-temperature nanoelectronics and BEOL integration.
-- **Autonomy (`Auto`): 7** — Hardware substrate enabling autonomous edge intelligence.
-- **Tractability (`Tract`): 8** — Already transitioning into commercial 200mm foundries.
-- **Verifiability (`Verif`): 9** — Measured directly via silicon yield, EDP, and TOPS/W.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Enables much larger models within fixed area/memory-bandwidth envelopes.
+- **Compute Efficiency (`Comp`): 5** — Nanoscale vertical ILVs crush memory-wall latency.
+- **Energy Efficiency (`Energy`): 5** — Eliminates expensive off-chip DRAM/HBM data movement.
+- **Scientific Acceleration (`Sci`): 3.5** — Advances low-temperature nanoelectronics and BEOL integration.
+- **Autonomy (`Auto`): 3.5** — Hardware substrate enabling autonomous edge intelligence.
+- **Tractability (`Tract`): 4** — Already transitioning into commercial 200mm foundries.
+- **Verifiability (`Verif`): 4.5** — Measured directly via silicon yield, EDP, and TOPS/W.
 - **Safety / Alignment Impact:** Neutral/positive.
 
 #### 9. Cross-Links
@@ -1136,13 +1158,14 @@ Nanomaterials science and semiconductor process engineering govern lift-off-free
 
 - **Discipline:** Materials Science × AI
 - **Subfield:** Ion-Gated Nanodevices & Temporal Reservoir Computing
-- **Problem Category:** Materials / Hardware Co-Design
+- **Problem Category:** Engineering bottleneck
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Early Device Prototypes (2025–2026)
-- **AI Relevance:** Medium-High (Enables hardware-native multi-timescale temporal processing for edge AI)
-- **Evidence Quality:** High (Peer-reviewed *Nature* / IEEE / semiconductor literature 2025–2026)
+- **Research Maturity:** EMERGING
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
 - **Timeline Outlook:** 2027–2032
 - **Priority Score:** 3.83 / 5.00 *(Cap: 3.5, Comp: 4, Energy: 4.5, Sci: 3.5, Auto: 3.5, Tract: 4, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Materials / Hardware Co-Design | Research Maturity: Early Device Prototypes (2025–2026) | AI Relevance: Medium-High (Enables hardware-native multi-timescale temporal processing for edge AI) | Evidence Quality: High (Peer-reviewed *Nature* / IEEE / semiconductor literature 2025–2026)
 
 #### 1. Core Problem Statement
 How to engineer solid-ion-gated carbon nanotube transistors and memristor–thin-film-transistor (TFT) stacks with wide-range, electrically programmable temporal relaxation dynamics (spanning microseconds to milliseconds and beyond) so that neuromorphic and reservoir-computing hardware can natively process multi-timescale real-world signals (speech, biosignals, control) without rigid, fixed hardware time constants.
@@ -1171,14 +1194,14 @@ Solid-state electrochemistry and materials science govern mobile-ion migration, 
 - **2028:** Array of >1,000 solid-ion-gated CNT/TFT reservoir elements demonstrating programmable 10 $\mu$s–10 ms dynamics with <5% thermal drift across 0–60 °C.
 - **2031:** Ultra-low-power wearable/robotic temporal processor using physical reservoir dynamics.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 7** — Native multi-timescale temporal sequence processing.
-- **Compute Efficiency (`Comp`): 8** — Physical dynamics replace recurrent digital matrix multiplies.
-- **Energy Efficiency (`Energy`): 9** — Sub-milliwatt continuous temporal inference.
-- **Scientific Acceleration (`Sci`): 7** — Advances solid-state ionics for neuromorphics.
-- **Autonomy (`Auto`): 7** — Supports real-time adaptive edge control.
-- **Tractability (`Tract`): 8** — Device-level prototypes already demonstrated.
-- **Verifiability (`Verif`): 8** — Directly measurable time constants and benchmark accuracy.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 3.5** — Native multi-timescale temporal sequence processing.
+- **Compute Efficiency (`Comp`): 4** — Physical dynamics replace recurrent digital matrix multiplies.
+- **Energy Efficiency (`Energy`): 4.5** — Sub-milliwatt continuous temporal inference.
+- **Scientific Acceleration (`Sci`): 3.5** — Advances solid-state ionics for neuromorphics.
+- **Autonomy (`Auto`): 3.5** — Supports real-time adaptive edge control.
+- **Tractability (`Tract`): 4** — Device-level prototypes already demonstrated.
+- **Verifiability (`Verif`): 4** — Directly measurable time constants and benchmark accuracy.
 - **Safety / Alignment Impact:** Neutral/positive.
 
 #### 9. Cross-Links
@@ -1190,13 +1213,14 @@ Solid-state electrochemistry and materials science govern mobile-ion migration, 
 
 - **Discipline:** AI × Autonomous Scientific Discovery
 - **Subfield:** Embodied Scientific Agents & Cloud-Lab Automation
-- **Problem Category:** Autonomous Systems / Safety & Verification
+- **Problem Category:** Research opportunity
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Peer-Reviewed Milestone (*Nature* 2023)
-- **AI Relevance:** Critical (Connects frontier LLM reasoning directly to physical wet-lab experimentation)
-- **Evidence Quality:** High (Peer-reviewed *Nature*, 2023)
-- **Timeline Outlook:** 2025–2029
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** CRITICAL
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2029
 - **Priority Score:** 3.98 / 5.00 *(Cap: 4, Comp: 3, Energy: 3, Sci: 5, Auto: 4.5, Tract: 4, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Autonomous Systems / Safety & Verification | Research Maturity: Peer-Reviewed Milestone (*Nature* 2023) | AI Relevance: Critical (Connects frontier LLM reasoning directly to physical wet-lab experimentation) | Evidence Quality: High (Peer-reviewed *Nature*, 2023)
 
 #### 1. Core Problem Statement
 How to enable LLM-based scientific agents to autonomously plan, debug, and execute complex multi-step wet-lab experiments via robotic cloud-lab APIs—integrating literature search, hardware documentation parsing, and real-time error recovery—while providing formal, unbypassable chemical/biological safety guardrails and reproducible protocol verification.
@@ -1205,7 +1229,7 @@ How to enable LLM-based scientific agents to autonomously plan, debug, and execu
 Experimental chemistry and laboratory automation supply reaction protocols, safety data sheets (SDS), and robotic liquid-handling/synthesis APIs, while AI supplies tool-augmented reasoning, code generation, and closed-loop error handling.
 
 #### 3. Current State of Knowledge & Verified Literature
-- **Coscientist** (Boiko, MacKnight, Kline & Gomes, *Nature*, 2023, *"Autonomous chemical research with large language models"*) demonstrated a GPT-4-driven agent capable of browsing documentation, searching the web, writing robotic control code, and autonomously planning and executing palladium-catalyzed cross-coupling reactions on cloud-lab hardware (Emerald Cloud Lab).
+- **Coscientist** (Boiko, MacKnight, Kline & Gomes, *Nature*, 2023, *[Autonomous chemical research with large language models](https://scholar.google.com/scholar?q=Autonomous%20chemical%20research%20with%20large%20language%20models)*) demonstrated a GPT-4-driven agent capable of browsing documentation, searching the web, writing robotic control code, and autonomously planning and executing palladium-catalyzed cross-coupling reactions on cloud-lab hardware (Emerald Cloud Lab).
 
 #### 4. Key Technical & Theoretical Bottlenecks
 - **Physical failure modes:** Liquid-handling robots encounter bubbles, precipitates, viscosity mismatches, and sensor faults that text-only LLMs cannot observe without rich multimodal feedback.
@@ -1226,14 +1250,14 @@ Experimental chemistry and laboratory automation supply reaction protocols, safe
 - **2027:** Autonomous wet-lab agent executing >100-step multi-day synthesis campaigns with >90% fault-recovery rate and zero safety-policy violations under adversarial red-teaming.
 - **2029:** Standardized open-source lab-execution IR adopted across major cloud labs.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Extends AI agency into physical experimental science.
-- **Compute Efficiency (`Comp`): 6** — Bottlenecked by physical reaction times rather than FLOPs.
-- **Energy Efficiency (`Energy`): 6** — Robotic lab efficiency improves via optimized experimental designs.
-- **Scientific Acceleration (`Sci`): 10** — Directly multiplies wet-lab research throughput.
-- **Autonomy (`Auto`): 9** — End-to-end literature-to-hardware execution.
-- **Tractability (`Tract`): 8** — Proven in *Nature* 2023; active engineering scaling.
-- **Verifiability (`Verif`): 9** — Physical yields, NMR/MS, and safety logs provide ground truth.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Extends AI agency into physical experimental science.
+- **Compute Efficiency (`Comp`): 3** — Bottlenecked by physical reaction times rather than FLOPs.
+- **Energy Efficiency (`Energy`): 3** — Robotic lab efficiency improves via optimized experimental designs.
+- **Scientific Acceleration (`Sci`): 5** — Directly multiplies wet-lab research throughput.
+- **Autonomy (`Auto`): 4.5** — End-to-end literature-to-hardware execution.
+- **Tractability (`Tract`): 4** — Proven in *Nature* 2023; active engineering scaling.
+- **Verifiability (`Verif`): 4.5** — Physical yields, NMR/MS, and safety logs provide ground truth.
 - **Safety / Alignment Impact:** High stakes — requires strict dual-use screening and physical interlocks.
 
 #### 9. Cross-Links
@@ -1245,13 +1269,14 @@ Experimental chemistry and laboratory automation supply reaction protocols, safe
 
 - **Discipline:** AI × Autonomous Scientific Discovery
 - **Subfield:** Automated ML Research & Epistemic Verification
-- **Problem Category:** Autonomous Systems / Recursive AI
+- **Problem Category:** Research opportunity
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Preprint Demonstrations (arXiv 2024–2025)
-- **AI Relevance:** Critical (Direct prototype of recursive AI-improving-AI research loops)
-- **Evidence Quality:** Medium-High (Preprints: [arXiv:2408.06292](https://arxiv.org/abs/2408.06292), 2024 & v2 2025; not yet peer-reviewed journal)
-- **Timeline Outlook:** 2025–2029
+- **Research Maturity:** EMERGING
+- **AI Relevance:** CRITICAL
+- **Evidence Quality:** MEDIUM
+- **Timeline Outlook:** 2027–2029
 - **Priority Score:** 4.05 / 5.00 *(Cap: 4.5, Comp: 3.5, Energy: 3, Sci: 4.5, Auto: 5, Tract: 4, Verif: 3.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Autonomous Systems / Recursive AI | Research Maturity: Preprint Demonstrations (arXiv 2024–2025) | AI Relevance: Critical (Direct prototype of recursive AI-improving-AI research loops) | Evidence Quality: Medium-High (Preprints: [arXiv:2408.06292](https://arxiv.org/abs/2408.06292), 2024 & v2 2025; not yet peer-reviewed journal)
 
 #### 1. Core Problem Statement
 How to design open-ended autonomous computational research agents—which generate hypotheses, write and execute experimental code, analyze plots, draft manuscripts, and critique results—that produce genuinely novel, reproducible, and non-trivial scientific/AI breakthroughs rather than incremental variations, cherry-picked baselines, or reward-hacked metrics.
@@ -1281,14 +1306,14 @@ Metascience, philosophy of science, and peer-review methodology define novelty, 
 - **2027:** Autonomous ML research agent producing an idea + implementation accepted (under blind review) at a top-tier venue (NeurIPS/ICML/ICLR) with 100% independently reproducible code.
 - **2029:** Autonomous discovery of a widely adopted training optimizer or architectural primitive beating human-designed baselines at >1B-parameter scale.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 9** — Directly accelerates AI algorithmic capability.
-- **Compute Efficiency (`Comp`): 7** — High parallel experiment cost, offset by discovered algorithmic efficiency.
-- **Energy Efficiency (`Energy`): 6** — Significant cluster usage during search.
-- **Scientific Acceleration (`Sci`): 9** — Generalizes to all computational sciences.
-- **Autonomy (`Auto`): 10** — Full end-to-end research lifecycle automation.
-- **Tractability (`Tract`): 8** — Working open-source prototypes already exist.
-- **Verifiability (`Verif`): 7** — Code is reproducible, but scientific novelty/significance auditing remains hard.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4.5** — Directly accelerates AI algorithmic capability.
+- **Compute Efficiency (`Comp`): 3.5** — High parallel experiment cost, offset by discovered algorithmic efficiency.
+- **Energy Efficiency (`Energy`): 3** — Significant cluster usage during search.
+- **Scientific Acceleration (`Sci`): 4.5** — Generalizes to all computational sciences.
+- **Autonomy (`Auto`): 5** — Full end-to-end research lifecycle automation.
+- **Tractability (`Tract`): 4** — Working open-source prototypes already exist.
+- **Verifiability (`Verif`): 3.5** — Code is reproducible, but scientific novelty/significance auditing remains hard.
 - **Safety / Alignment Impact:** Critical — requires strict sandboxing and oversight for recursive self-improvement.
 
 #### 9. Cross-Links
@@ -1300,13 +1325,14 @@ Metascience, philosophy of science, and peer-review methodology define novelty, 
 
 - **Discipline:** AI × Autonomous Scientific Discovery
 - **Subfield:** Bayesian Experimental Design & Amortized Inference
-- **Problem Category:** Algorithmic / Statistical Decision Theory
+- **Problem Category:** Algorithmic limitation
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Peer-Reviewed Foundation Method (ICML 2021)
-- **AI Relevance:** High (Eliminates the online optimization bottleneck in active learning and autonomous labs)
-- **Evidence Quality:** High (Peer-reviewed ICML 2021)
-- **Timeline Outlook:** 2025–2029
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** HIGH
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2029
 - **Priority Score:** 4.23 / 5.00 *(Cap: 4, Comp: 4.5, Energy: 4, Sci: 4.5, Auto: 4.5, Tract: 4, Verif: 4)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Algorithmic / Statistical Decision Theory | Research Maturity: Peer-Reviewed Foundation Method (ICML 2021) | AI Relevance: High (Eliminates the online optimization bottleneck in active learning and autonomous labs) | Evidence Quality: High (Peer-reviewed ICML 2021)
 
 #### 1. Core Problem Statement
 How to scale amortized sequential Bayesian Optimal Experimental Design (BOED)—which trains a deep policy upfront to select the most informative next experiment in milliseconds via a single forward pass—from low-dimensional parametric simulators to high-dimensional, misspecified, non-differentiable real-world scientific systems (such as particle physics detectors, autonomous chemistry labs, and closed-loop neuroscience).
@@ -1335,14 +1361,14 @@ Bayesian statistics and information theory define mutual-information objectives 
 - **2027:** Amortized BOED policy deployed in a real-time physical experiment (e.g., quantum readout or autonomous synthesis) achieving >3× sample-efficiency gain over non-adaptive/greedy baselines.
 - **2029:** Misspecification-robust amortized experimental design standard across automated cloud labs.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 8** — Dramatically improves active data acquisition and sample efficiency.
-- **Compute Efficiency (`Comp`): 9** — Millisecond forward-pass design replaces heavy online MCMC/optimization.
-- **Energy Efficiency (`Energy`): 8** — Fewer physical and computational experiments required.
-- **Scientific Acceleration (`Sci`): 9** — Universally applicable across experimental sciences.
-- **Autonomy (`Auto`): 9** — Real-time closed-loop decision-making without human intervention.
-- **Tractability (`Tract`): 8** — Strong ICML 2021 foundation; clear robustness extensions.
-- **Verifiability (`Verif`): 8** — Directly measurable via posterior entropy reduction and experiment count.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4** — Dramatically improves active data acquisition and sample efficiency.
+- **Compute Efficiency (`Comp`): 4.5** — Millisecond forward-pass design replaces heavy online MCMC/optimization.
+- **Energy Efficiency (`Energy`): 4** — Fewer physical and computational experiments required.
+- **Scientific Acceleration (`Sci`): 4.5** — Universally applicable across experimental sciences.
+- **Autonomy (`Auto`): 4.5** — Real-time closed-loop decision-making without human intervention.
+- **Tractability (`Tract`): 4** — Strong ICML 2021 foundation; clear robustness extensions.
+- **Verifiability (`Verif`): 4** — Directly measurable via posterior entropy reduction and experiment count.
 - **Safety / Alignment Impact:** Positive (minimizes hazardous or wasteful physical trials).
 
 #### 9. Cross-Links
@@ -1354,13 +1380,14 @@ Bayesian statistics and information theory define mutual-information objectives 
 
 - **Discipline:** AI × Autonomous Scientific Discovery
 - **Subfield:** Scientific Foundation Models, Geometric Deep Learning & Symbolic Discovery
-- **Problem Category:** Modeling / Epistemic Interpretability
+- **Problem Category:** Research opportunity
 - **Status:** ACTIVE RESEARCH
-- **Research Maturity:** Peer-Reviewed Milestones (*Science Advances* 2020, ICML 2021, *Nature* 2025)
-- **AI Relevance:** Critical (Turns black-box scientific foundation models into human-interpretable, causally valid physical laws)
-- **Evidence Quality:** High (Peer-reviewed *Science Advances* 2020; ICML 2021; *Nature* 2025)
-- **Timeline Outlook:** 2026–2031
+- **Research Maturity:** FRONTIER
+- **AI Relevance:** CRITICAL
+- **Evidence Quality:** HIGH
+- **Timeline Outlook:** 2027–2031
 - **Priority Score:** 4.23 / 5.00 *(Cap: 4.5, Comp: 4, Energy: 3.5, Sci: 5, Auto: 4, Tract: 4, Verif: 4.5)*
+- **Classification Notes:** Original classification labels (normalized to README §6 vocabularies): Problem Category: Modeling / Epistemic Interpretability | Research Maturity: Peer-Reviewed Milestones (*Science Advances* 2020, ICML 2021, *Nature* 2025) | AI Relevance: Critical (Turns black-box scientific foundation models into human-interpretable, causally valid physical laws) | Evidence Quality: High (Peer-reviewed *Science Advances* 2020; ICML 2021; *Nature* 2025)
 
 #### 1. Core Problem Statement
 How to bridge large-scale, high-dimensional scientific foundation models (which achieve superhuman predictive accuracy across Earth systems, fluid dynamics, and many-body physics) with symmetry-preserving, unit-consistent symbolic regression and causal discovery—automatically distilling interpretable, causally valid equations and conservation laws from noisy, high-dimensional observational and simulated data.
@@ -1391,14 +1418,14 @@ Theoretical physics provides dimensional analysis, conservation laws, and Euclid
 - **2027:** Automated distillation of a novel, dimensionally consistent subgrid closure law from a high-resolution climate or turbulence foundation model that improves out-of-distribution generalization.
 - **2030:** Closed-loop causal-symbolic discovery system deriving previously unknown governing equations from raw experimental sensor data.
 
-#### 8. 8 AI Impact Dimensions
-- **Capability (`Cap`): 9** — Combines foundation-model scale with exact out-of-distribution law generalization.
-- **Compute Efficiency (`Comp`): 8** — Distilled symbolic laws execute at negligible runtime cost.
-- **Energy Efficiency (`Energy`): 7** — Cuts inference energy of massive scientific models.
-- **Scientific Acceleration (`Sci`): 10** — Directly produces human-understandable scientific theories.
-- **Autonomy (`Auto`): 8** — Automates hypothesis-to-equation synthesis.
-- **Tractability (`Tract`): 8** — Built on proven AI Feynman, EGNN, and Aurora foundations.
-- **Verifiability (`Verif`): 9** — Symbolic equations are transparent, unit-checkable, and falsifiable.
+#### 8. AI Impact Dimensions (1–5; same seven component ratings used in Priority Score):
+- **Capability (`Cap`): 4.5** — Combines foundation-model scale with exact out-of-distribution law generalization.
+- **Compute Efficiency (`Comp`): 4** — Distilled symbolic laws execute at negligible runtime cost.
+- **Energy Efficiency (`Energy`): 3.5** — Cuts inference energy of massive scientific models.
+- **Scientific Acceleration (`Sci`): 5** — Directly produces human-understandable scientific theories.
+- **Autonomy (`Auto`): 4** — Automates hypothesis-to-equation synthesis.
+- **Tractability (`Tract`): 4** — Built on proven AI Feynman, EGNN, and Aurora foundations.
+- **Verifiability (`Verif`): 4.5** — Symbolic equations are transparent, unit-checkable, and falsifiable.
 - **Safety / Alignment Impact:** High positive impact via complete mechanistic interpretability.
 
 #### 9. Cross-Links
